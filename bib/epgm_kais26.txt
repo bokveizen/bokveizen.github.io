@@ -1,0 +1,11 @@
+@article{Bu2026EPGM,
+  title={Edge Probability Graph Models Beyond Edge Independency: Concepts, Analyses, and Algorithms},
+  author={Bu, Fanchen and Yang, Ruochen and Bogdan, Paul and Shin, Kijung},
+  journal={Knowledge and Information Systems},
+  volume={68},
+  pages={321},
+  year={2026},
+  publisher={Springer},
+  doi={10.1007/s10115-026-02939-3},
+  url={https://doi.org/10.1007/s10115-026-02939-3}
+}
