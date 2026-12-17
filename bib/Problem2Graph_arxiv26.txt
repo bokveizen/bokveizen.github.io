@@ -1,0 +1,8 @@
+@misc{bu2026problem2graph,
+  title={{Problem2Graph}: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations},
+  author={Bu, Fanchen and Lee, Soo Yong and Shin, Kijung},
+  year={2026},
+  eprint={2612.26508},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL}
+}
