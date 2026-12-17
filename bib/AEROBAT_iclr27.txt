@@ -1,0 +1,6 @@
+@inproceedings{lee2027causal,
+  title={Causal Behavioral Evaluation of AI Agents at Scale via Automated Behavioral Science},
+  author={Lee, Soo Yong and Lee, Jongha and Chun, Jaewan and Hwang, Hyunjin and Bu, Fanchen and Hwang, Dongyeong and Ben-Zion, Ziv and Kim, Taekwan and Borsboom, Denny and Yoo, Jaemin and Shin, Kijung},
+  booktitle={ICLR},
+  year={2027}
+}
