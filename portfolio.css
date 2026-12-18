@@ -272,7 +272,7 @@ footer,
 }
 #news a {
   display: grid;
-  grid-template-columns: 112px 1fr auto;
+  grid-template-columns: 132px 1fr auto;
   align-items: baseline;
   padding: 5px 0;
   color: inherit;
@@ -524,7 +524,7 @@ footer {
     padding: 8px 12px;
   }
   #news a {
-    grid-template-columns: 50px 1fr;
+    grid-template-columns: 64px 1fr;
     gap: 10px;
     font-size: 14px;
     padding: 8px 0;
