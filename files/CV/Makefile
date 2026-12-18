@@ -5,7 +5,7 @@ TEXFLAGS = -interaction=nonstopmode -halt-on-error
 
 all: $(PDF)
 
-$(PDF): $(MAIN).tex resume.cls fontawesome.sty linespacing_fix.sty Makefile
+$(PDF): $(MAIN).tex publications.tex resume.cls fontawesome.sty linespacing_fix.sty Makefile
 	latexmk -xelatex -jobname=$(basename $(PDF)) $(TEXFLAGS) $(MAIN).tex
 
 resume.pdf: resume.tex resume.cls fontawesome.sty linespacing_fix.sty
