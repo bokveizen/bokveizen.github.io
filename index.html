@@ -1,1297 +1,530 @@
-<html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fanchen Bu 卜凡辰 · KAIST</title><meta name="description" content="Graph mining, graph algorithms and combinatorial optimization at KAIST. Publications and research experience of Fanchen Bu.">
+<meta property="og:title" content="Fanchen Bu 卜凡辰 · KAIST"><meta property="og:description" content="Graph mining, graph algorithms and combinatorial optimization at KAIST. Publications and research experience of Fanchen Bu.">
+<meta property="og:image" content="https://bokveizen.github.io/figs/me_2024b_smaller.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Fanchen Bu", "alternateName": ["\u535c\u51e1\u8fb0", "Vezen"], "url": "https://bokveizen.github.io/", "affiliation": "KAIST"}</script>
+<link rel="icon" href="assets/graph.svg">
+<script>try{document.documentElement.dataset.theme=localStorage.theme||''}catch{}</script>
+<link rel="stylesheet" href="portfolio.css"><script defer src="site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main"><a class="brand" href="index.html"><img src="assets/graph.svg" width="29" height="29" alt="">Fanchen Bu</a>
+<button id="menu" hidden aria-expanded="false" aria-controls="links">Menu</button>
+<div id="links"><a href="#about">About</a><a href="#publications">Publications</a><a href="#education">Experience</a><a href="#academic-services">Academic service</a><a href="beyond.html">Beyond research</a><a href="files/CV/CV_Fanchen_Bu_latest.pdf">CV ↗</a></div>
+<button id="theme" hidden aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 14A9 9 0 0 1 10 3a9 9 0 1 0 10 11Z"/></svg></button></nav></header>
+<main id="main"><section id="about">
+<a class="photo" href="figs/me_2024b_full.jpg"><img width="640" height="1217" src="assets/portrait.webp" alt="Fanchen Bu"></a>
+<div>
+<div class="label">PhD student · KAIST</div>
+<h1>Fanchen Bu <span lang="zh">卜凡辰</span></h1>
+<p>Hi, I’m Fanchen <small>/fantʂʰən/</small>. You can also call me Vezen <small>/vezən/</small>.</p>
+<p>I study <strong>graph mining</strong>, <strong>graph algorithms</strong>, and <strong>combinatorial optimization</strong> at the <a href="https://sites.google.com/view/kaistdata">Data Mining Lab</a> at KAIST, advised by <a href="https://scholar.google.com/citations?user=Yp3Cz5AAAAAJ">Prof. Kijung Shin</a>.</p>
+<div class="contact" id="resume-cv-link">
+<a class="primary" href="files/CV/CV_Fanchen_Bu_latest.pdf">View CV ↗</a>
+<a href="mailto:boqvezen97@kaist.ac.kr">Email</a>
+<a href="https://scholar.google.com/citations?user=XjNu7-AAAAAJ">Google Scholar</a>
+<a href="https://github.com/bokveizen">GitHub</a>
+<a href="https://www.linkedin.com/in/fanchen-bu-1268a1255/">LinkedIn</a>
+</div></div></section>
 
-<head>
-	<meta name="description" content="Personal homepage of Fanchen Bu">
-	<link rel="preload" as="image" href="figs/me_2024b_smaller.jpg">
-
-	<!-- Add more meta tags -->
-	<meta name="keywords" content="Fanchen Bu, KAIST, Data Mining, Graph Mining, Computer Science">
-	<meta name="author" content="Fanchen Bu">
-	<meta property="og:title" content="BU, Fanchen (卜凡辰)">
-	<meta property="og:description" content="Personal homepage of Fanchen Bu">
-	<meta property="og:image" content="figs/me_2024b_smaller.jpg">
-	<meta property="og:type" content="website">
-
-	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-	<!-- <meta name="google-site-verification" content="kwlXUKfNdOxJAEYbMJerUGzWPWJcIAabZrgx9hqg_wI" /> -->
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-	<link rel="preload" as="image" href="figs/me_2024b_smaller.jpg">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-
-	<!-- Add cache control -->
-	<meta http-equiv="Cache-Control" content="max-age=31536000">
-
-	<!-- Add expires header -->
-	<meta http-equiv="Expires" content="31536000">
-
-	<title>BU, Fanchen卜凡辰</title>
-	<link rel="stylesheet" href="main.css">
-	<style>
-		/* Blank link hover tooltips */
-		a[href=""],
-		a[href="#"],
-		a:not([href]) {
-			position: relative;
-			cursor: not-allowed;
-			color: #888;
-			text-decoration: underline dotted;
-		}
-
-		/* Tooltip styling */
-		a[href=""]:hover::after,
-		a[href="#"]:hover::after,
-		a:not([href]):hover::after {
-			content: "Coming Soon";
-			position: absolute;
-			bottom: 100%;
-			left: 50%;
-			transform: translateX(-50%);
-			background: #333;
-			color: white;
-			padding: 8px 12px;
-			border-radius: 4px;
-			font-size: 12px;
-			white-space: nowrap;
-			z-index: 1000;
-			margin-bottom: 5px;
-			pointer-events: none;
-		}
-
-		/* Tooltip arrow */
-		a[href=""]:hover::before,
-		a[href="#"]:hover::before,
-		a:not([href]):hover::before {
-			content: "";
-			position: absolute;
-			bottom: 100%;
-			left: 50%;
-			transform: translateX(-50%);
-			border: 5px solid transparent;
-			border-top-color: #333;
-			z-index: 1000;
-			pointer-events: none;
-		}
-
-		/* Custom messages using data attributes */
-		a[data-tooltip]:hover::after {
-			content: attr(data-tooltip);
-		}
-	</style>
-</head>
-
-<body>
-<nav aria-label="Main navigation">
-	<button type="button" class="menu-icon" onclick="toggleMenu()" aria-label="Toggle navigation" aria-controls="menuLinks" aria-expanded="false">☰</button>
-	<div class="menu-links" id="menuLinks">
-		<a href="#education">Education</a>
-		<a href="#research-experience">Research Experience</a>
-		<a href="#publications">Publications</a>
-		<a href="#languages">Languages</a>
-		<a href="#academic-services">Academic Services</a>
-		<a href="#favorite-music">Others</a>
-	</div>
-</nav>
-<!-- JavaScript to Toggle Menu -->
-<script>
-	const mobileMenu = window.matchMedia('(max-width: 900px)');
-	function setMenuOpen(open) {
-		document.getElementById('menuLinks').classList.toggle('is-open', open);
-		document.querySelector('.menu-icon').setAttribute('aria-expanded', String(open));
-	}
-	function toggleMenu() {
-		setMenuOpen(!document.getElementById('menuLinks').classList.contains('is-open'));
-	}
-	mobileMenu.addEventListener('change', () => setMenuOpen(false));
-
-	// Collapse the menu after clicking a link on mobile devices
-	const menuItems = document.querySelectorAll('#menuLinks a');
-	menuItems.forEach(item => {
-		item.addEventListener('click', () => {
-			if (mobileMenu.matches) setMenuOpen(false);
-		});
-	});
-</script>
-
-<!-- Add theme toggle button -->
-	<button type="button" onclick="toggleTheme()" class="theme-button">
-		🌓 Theme
-	</button>
-
-<script>
-	function toggleTheme() {
-		const body = document.body;
-		const currentTheme = body.getAttribute('data-theme');
-		const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-		body.setAttribute('data-theme', newTheme);
-		localStorage.setItem('theme', newTheme);
-	}
-
-	// Initialize theme
-	const savedTheme = localStorage.getItem('theme') || 'light';
-	document.body.setAttribute('data-theme', savedTheme);
-</script>
-
-<button onclick="topFunction()" id="backToTop" style="position: fixed;
-               bottom: 20px;
-               right: 20px;
-               display: none;
-               padding: 10px;
-               border-radius: 5px;
-               cursor: pointer;
-               z-index: 1000;">
-	↑ Top
-</button>
-
-<script>
-	// Back to top button
-	window.onscroll = function () { scrollFunction() };
-
-	function scrollFunction() {
-		const button = document.getElementById("backToTop");
-		if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-			button.style.display = "block";
-		} else {
-			button.style.display = "none";
-		}
-	}
-
-	function topFunction() {
-		document.body.scrollTop = 0;
-		document.documentElement.scrollTop = 0;
-	}
-</script>
-
-	<article id="34c8c9d9-b57d-46f3-a886-54a83c0be014" class="page sans">
-		<header>
-			<h1 class="page-title">BU, Fanchen 卜凡辰</h1>
-			<p class="page-description"></p>
-		</header>
-		<div class="page-body">
-			<div id="498226b2-532a-4371-b896-6f904ddd55c6" style="display: flex; flex-wrap: wrap; align-items: center;">
-				<div class="myPhoto" id="77ce0ed0-c177-42d0-b0d3-a098aef3f316">
-					<figure id="cc0d5e2b-7ba6-487f-92d1-491c1d7ce252" class="image" style="text-align:left"><a
-							href="figs/me_2024b_full.jpg">
-							<!-- <img style="width:1000px"
-								src="figs/me_2024b_smaller.jpg" /> -->
-							<img loading="lazy" src="figs/me_2024b_smaller.jpg" alt="Fanchen Bu - KAIST PhD Student"
-								style="width:100%; max-width:1000px;" srcset="figs/me_2024b_smaller.jpg 300w,
-											figs/me_2024b_full.jpg 1000w" sizes="(max-width: 600px) 300px, 1000px">
-						</a>
-					</figure>
-				</div>
-				<div style="flex: 2 0 300px;">
-					<p id="30d5888e-0725-42f0-a3b4-ca3789f0a29e" class=""><strong>😊 Hi, I am Fanchen (/fantʂʰən/)! You
-							can also call me Vezen (/vezən/). </strong></p>
-					<p id="d4296a40-6969-46b1-9373-c106de3600d9" class="">I am a <strong>PhD student </strong>in the <a
-							href="https://sites.google.com/view/kaistdata">Data Mining Lab</a> at KAIST, under <a
-							href="https://scholar.google.com/citations?user=Yp3Cz5AAAAAJ">Prof. Shin, Kijung</a>. </p>
-					<p id="e69beba2-fb9b-43a4-8729-dfee67cb6718" class="">My research interests lie in <strong>graph
-							mining</strong>, <strong>graph algorithms</strong>, and <strong>combinatorial
-							optimization</strong>.</p>
-					<p id="147bb31f-c57b-4b46-91a5-e0a71a062f63" class="">Besides research, I like music 🎼, math 📐,
-						thinking 🤔, and exercise 🏋️‍♀️!</p>
-					<p id="ac78c8a3-bc80-4977-9d75-83c30a3fc0dc" class=""><strong>過則勿憚改。 When you make a mistake, don't
-							be afraid to correct yourself.<span style="display: block; text-align: right;">——《論語·學而》</span></strong></p>
-					<p id="5aa1cf00-c079-43e2-9355-d454a1ec408d" class=""></p>
-					<br>
-					<h3 id="01be90ee-d7ca-4185-b8d6-61ab3eb657af" class=""><strong>Contact</strong></h3>
-					<p id="fa80fa9a-dc32-4686-b9e4-62cfda4478c5" class=""><a href="mailto:boqvezen97@kaist.ac.kr">✉️
-							Email: boqvezen97@kaist.ac.kr</a></p>
-					<p id="ced4dee6-eb4c-42a4-a047-64bfdfc4e0cb" class=""><a href="https://github.com/bokveizen">👾
-							GitHub</a></p>
-					<p id="70d47121-f9ce-434d-a08a-f9cdf93bf7e2" class=""><a
-							href="https://www.linkedin.com/in/fanchen-bu-1268a1255/">💼 LinkedIn</a></p>
-					<p id="5b0f9917-3da8-43a0-92ed-8720fdcd7cf6" class=""></p>
-					<p id="resume-cv-link" class=""><a
-							href="https://bokveizen.github.io/files/CV/CV_Fanchen_Bu_latest.pdf">📄 CV</a></p>
-				</div>
-			</div>
-			<section id="education">
-				<h1 id="6d1ef24c-d8d9-4d97-a8e0-d5005e923f0f" class="">Education</h1>
-				<h3 id="1c023fc0-869f-49df-a8a3-c71ede717d22" class="">Ph.D. Student</h3>
-				<p id="09c7a5da-d106-401c-8081-d29e67bb91aa" class=""><em>2022.03 – 2027.02</em> | <strong>Korea Advanced
-						Institute
-						of Science and Technology (KAIST)</strong></p>
-				<ul id="ae1aa2b3-06f4-4156-866d-8c4f73b609cc" class="bulleted-list">
-					<li style="list-style-type:disc"><a href="https://sites.google.com/view/kaistdata/home">Data Mining
-							Lab</a> (Supervisor: <a href="https://scholar.google.com/citations?user=Yp3Cz5AAAAAJ">Prof. Shin, Kijung [신기정]</a>)</li>
-				</ul>
-				<ul id="120e56e6-91e7-4396-abac-47b0783c028d" class="bulleted-list">
-					<li style="list-style-type:disc">Electrical Engineering</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Thesis: On Higher-Order Dependencies in Complex Networks</li>
-				</ul>
-				<h3 id="04676e6e-c9af-4adf-bc65-7fbbd5853246" class="">M.S.</h3>
-				<p id="f3e6d6bd-4779-461b-986b-23a2ade0f9b2" class=""><em>2019.09 - 2021.08</em> | <strong>Korea
-						Advanced
-						Institute of Science and Technology (KAIST)</strong></p>
-				<ul id="6d67194d-1e14-4352-9d25-3d305cbac94e" class="bulleted-list">
-					<li style="list-style-type:disc"><a href="https://control.kaist.ac.kr/home">Control Lab</a>
-						(Supervisor:
-						<a href="https://scholar.google.com/citations?user=1SrVSfMAAAAJ">Prof. Chang, Dong Eui [장동의]</a>)
-					</li>
-				</ul>
-				<ul id="b70337f9-f020-4da8-b1e3-5784b73173d0" class="bulleted-list">
-					<li style="list-style-type:disc">Electrical Engineering, GPA: 4.21/4.3</li>
-				</ul>
-				<ul id="1f995fb0-b3cf-4e26-9933-6db0089c914f" class="bulleted-list">
-					<li style="list-style-type:disc">Thesis: A Novel Optimization Algorithm with Orthogonality for Deep
-						Neural Networks Inspired by Feedback Integrators</li>
-				</ul>
-				<h3 id="521f304b-d5ac-4a95-9ea0-6ab1a65cc484" class="">B.Eng.</h3>
-				<p id="6af1b3b6-ef43-4c55-8ba6-711e761d1e41" class=""><em>2015.09 - 2019.08</em> | <strong>University of
-						Chinese Academy of Sciences (UCAS)</strong></p>
-				<ul id="46c6c777-a6c4-49be-8dc8-b6aae8799a6c" class="bulleted-list">
-					<li style="list-style-type:disc">Computer Science and Technology, GPA: 3.71/4</li>
-				</ul>
-				<ul id="b47d71fb-c3b7-44a8-b31a-15254462af88" class="bulleted-list">
-					<li style="list-style-type:disc">Thesis: Vehicle Trajectory Prediction Based on Deep Learning
-						(Supervisor: <a href="https://scholar.google.com/citations?user=RxvYlNQAAAAJ">Prof. Zhao, Dongbin
-							[趙冬斌]</a>)
-					</li>
-				</ul>
-				<p id="16f98da5-9ab6-43cb-b111-9e23d4c6d09a" class="">
-				</p>
-				<hr id="bfd5d596-7025-44d9-b336-0754218d6281" />
-			</section>
-			<section id="research-experience">
-				<h1>Research Experience</h1>
-				<h3 class="">Visiting Researcher</h3>
-				<p class=""><em>2026.09 - 2026.11</em> | <strong>KTH Royal Institute of Technology</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Host: <a href="https://scholar.google.com/citations?hl=en&amp;user=11JgipcAAAAJ">Prof. Aristides Gionis</a></li>
-				</ul>
-				<h3 class="">Visiting Researcher</h3>
-				<p class=""><em>2025.03 - 2025.06</em> | <strong>CENTAI Institute (now Intesa Sanpaolo AI Research)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Host: <a href="https://scholar.google.com/citations?user=R1Jt75cAAAAJ">Dr. Bonchi,
-							Francesco</a></li>
-				</ul>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Collaborator: <a
-							href="https://scholar.google.com/citations?user=yMyLQ2cAAAAJ">Dr. Miyauchi, Atsushi [宮内 敦史]</a></li>
-				</ul>
-				<h3 id="7be92054-fde0-43f9-973c-06d2efb12828" class="">Research Assistant</h3>
-				<p id="584fbf87-2b82-41c4-9d53-d4731933a41f" class=""><em>2021.09 - 2022.02</em> | <strong>Korea
-						Advanced
-						Institute of Science and Technology (KAIST)</strong></p>
-				<ul id="3a352535-bf96-4073-89b0-7280a4d362d2" class="bulleted-list">
-					<li style="list-style-type:disc"><a href="https://sites.google.com/view/kaistdata/home">Data Mining
-							Lab</a> (Supervisor: <a href="https://scholar.google.com/citations?user=Yp3Cz5AAAAAJ">Prof. Shin, Kijung [신기정]</a>)</li>
-				</ul>
-				<hr />
-			</section>
-			<section id="publications">
-				<h1 id="7e43ded4-f3ad-41da-a8b3-71d4f932e7f1" class="">Publications</h1>
-				<blockquote id="253c4d19-b778-4add-8d0b-692bc49d9985" class=""><strong>You can also check them on
-					</strong><strong><a href="https://scholar.google.com/citations?user=XjNu7-AAAAAJ">Google
-							Scholar</a></strong><strong> or </strong><strong><a
-							href="https://www.semanticscholar.org/author/Fanchen-Bu/2065674134">Semantic
-							Scholar</a></strong></blockquote>
-				<blockquote id="bf8debf1-3203-4990-893a-766d8ffeb97c" class=""><strong><span
-							style="text-decoration: underline;">C</span>onference / <span
-							style="text-decoration: underline;">J</span>ournal / <span
-							style="text-decoration: underline;">P</span>reprint / <span
-							style="text-decoration: underline;">W</span>orkshop / <span
-							style="text-decoration: underline;">S</span>oftware</strong>
-				</blockquote>
-				<blockquote id="1ec6f3fc-05f2-4d18-a2b7-5fcd2e18accb" class=""><strong>*: equal contribution</strong>
-				</blockquote>
-				<h2 id="publications-2027" class="publication-year">2027</h2>
-				<p class="">[C23] <strong>Causal Behavioral Evaluation of AI Agents at Scale via Automated Behavioral Science</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Soo Yong Lee*, Jongha Lee*, Jaewan Chun, Hyunjin Hwang, <span style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Dongyeong Hwang, Ziv Ben-Zion, Taekwan Kim, Denny Borsboom, Jaemin Yoo, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ICLR 2027 [ </mark></strong><a href="https://arxiv.org/abs/2608.10030"><strong><mark class="highlight-blue">paper</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://github.com/syleeheal/AEROBAT"><strong><mark class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://bokveizen.github.io/bib/AEROBAT_iclr27.txt"><strong><mark class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue"> ]</mark></strong></li>
-				</ul>
-				<p class="">[C22] <strong>Distance-Decaying Core Decomposition</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Atsushi Miyauchi, Yeongho Kim, Jaewan Chun, Kijung Shin, and Francesco Bonchi</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">KDD 2027 [ </mark></strong><a href="https://arxiv.org/abs/2612.23693"><strong><mark class="highlight-blue">paper</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://github.com/bokveizen/distance-decaying-core"><strong><mark class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://bokveizen.github.io/bib/distance_decaying_core_kdd27.txt"><strong><mark class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue"> ]</mark></strong></li>
-				</ul>
-				<h2 id="publications-2026" class="publication-year">2026</h2>
-				<p class="">[C21] <strong>Toward a Science of AI Agent Societies</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Geon Lee*, <span style="border-bottom:0.05em solid"><strong>Fanchen Bu*</strong></span>, Soo Yong Lee*, Sunwoo Kim, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">KDD 2026 (Blue Sky Ideas Track) [ </mark></strong><a href="https://arxiv.org/abs/2611.25404"><strong><mark class="highlight-blue">paper</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://bokveizen.github.io/bib/AI_agent_societies_kdd26.txt"><strong><mark class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue"> ]</mark></strong></li>
-				</ul>
-				<p id="publication-j7" class="">[J7] <strong>Edge Probability Graph Models Beyond Edge
-						Independency: Concepts, Analyses, and Algorithms</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, Ruochen Yang, Paul Bogdan, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">Knowledge and Information Systems (KAIS) 2026 [ </mark></strong><a href="https://bokveizen.github.io/papers/epgm_kais26.pdf"><strong><mark class="highlight-blue">paper</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://github.com/bokveizen/edge-probability-graph-model"><strong><mark class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="bib/epgm_kais26.txt"><strong><mark class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue"> ]</mark></strong></li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><em><strong><mark class="highlight-blue">(Journal
-									Extension of <a href="#publication-c20">[C20]</a>)</mark></strong></em></li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><em><strong><mark class="highlight-blue">(Invited as one of the
-								best-ranked papers of ICDM 2025)</mark></strong></em></li>
-				</ul>
-				<p class="">[J6] <strong>A Survey on Centrality and Importance Measures in Hypergraphs: Categorization and Empirical Insights</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Jaewan Chun*, <span style="border-bottom:0.05em solid"><strong>Fanchen Bu*</strong></span>, Yeongho Kim, Atsushi Miyauchi, Francesco Bonchi, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ACM Computing Surveys (CSUR) 2026 [ </mark></strong><a href="https://arxiv.org/abs/2512.00107"><strong><mark class="highlight-blue">paper</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://github.com/jaewan01/hypergraph-centrality-survey"><strong><mark class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://bokveizen.github.io/bib/HG_cent_csur26.txt"><strong><mark class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue"> ]</mark></strong></li>
-				</ul>
-				<p class="">[J5] <strong>Revisiting LightGCN: Unexpected Inflexibility, Inconsistency, and A Remedy Towards Improved Recommendation</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Geon Lee, Kyungho Kim, <span style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Langzhang Liang, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ACM Transactions on Recommender Systems (TORS) 2026 [ </mark></strong><a href="https://bokveizen.github.io/papers/LightGCNpp_tors26.pdf"><strong><mark class="highlight-blue">paper</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://github.com/geon0325/LightGCNpp"><strong><mark class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://bokveizen.github.io/bib/LightGCNpp_tors26.txt"><strong><mark class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue"> ]</mark></strong></li>
-				</ul>
-				<p class="">[P2] <strong>Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Soo Yong Lee, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">arXiv:2612.26508 [ </mark></strong><a href="https://arxiv.org/abs/2612.26508"><strong><mark class="highlight-blue">paper</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://github.com/Problem2Graph/problem2graph"><strong><mark class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://problem2graph.github.io/"><strong><mark class="highlight-blue">website</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://github.com/Problem2Graph/problem2graph/releases/tag/v1.0.2"><strong><mark class="highlight-blue">dataset</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://bokveizen.github.io/bib/Problem2Graph_arxiv26.txt"><strong><mark class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue"> ]</mark></strong></li>
-				</ul>
-				<p class="">[P1] <strong>Do Higher-Order Models Win for Higher-Order Reasons? Rethinking Performance Gains in Hypergraph Learning</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Fan Li, Geon Lee, Sunwoo Kim, Xiaoyang Wang, Renaud Lambiotte, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">arXiv:2610.07981 [ </mark></strong><a href="https://arxiv.org/abs/2610.07981"><strong><mark class="highlight-blue">paper</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://anonymous.4open.science/r/HO-perf-attribution/"><strong><mark class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue"> | </mark></strong><a href="https://bokveizen.github.io/bib/Higher_Order_Reasons_arxiv26.txt"><strong><mark class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue"> ]</mark></strong></li>
-				</ul>
-				<h2 id="publications-2025" class="publication-year">2025</h2>
-				<p id="publication-c20" class="">[C20] <strong>Edge Probability Graph Models Beyond Edge
-						Independency: Concepts, Analyses, and Algorithms</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, Ruochen Yang, Paul Bogdan, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ICDM 2025 [
-							</mark></strong><a href="https://arxiv.org/abs/2405.16726"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a
-							href="https://github.com/bokveizen/edge-probability-graph-model"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/slides/EPGM_icdm25.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://www.youtube.com/watch?v=thzdlthFFZk"><strong><mark
-									class="highlight-blue">video</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/bib/epgm_icdm25.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><em><strong><mark class="highlight-blue">(Journal
-									Extension in KAIS 2026 <a href="#publication-j7">[J7]</a>)</mark></strong></em></li>
-				</ul>
-
-				<p class="">[C19] <strong>Identifying Group Anchors in Real-World Group Interactions Under Label
-						Scarcity</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, Geon Lee, Minyoung Choe, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ICDM 2025 [
-							</mark></strong><a href="https://arxiv.org/abs/2509.20762"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://github.com/bokveizen/anchor_radar"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/slides/anchor_icdm25.pdf"><strong><mark
-								class="highlight-blue">slides</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://www.youtube.com/watch?v=wzcjLBKfMzQ"><strong><mark
-									class="highlight-blue">video</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/bib/anchor_icdm25.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-
-				<p class="">[C18] <strong>HyperSearch: Prediction of New Hyperedges through Unconstrained yet Efficient
-						Search</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Hyunjin Choo, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Hyunjin Hwang,
-						Young-Gyu Yoon, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">
-						<mark class="highlight-blue"><strong>ICDM 2025 [ </strong></mark>
-						<a href="https://arxiv.org/abs/2510.17153"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a>
-						<mark class="highlight-blue"><strong> | </strong></mark>
-						<a href="https://github.com/jin-choo/HyperSearch"><mark
-								class="highlight-blue"><strong>code</strong></mark></a>
-						<mark class="highlight-blue"><strong> | </strong></mark>
-						<a href="https://bokveizen.github.io/slides/hypersearch_icdm25.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://www.youtube.com/watch?v=GaJ6FiYRQus"><strong><mark
-									class="highlight-blue">video</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong>
-						<a href="https://bokveizen.github.io/bib/HyperSearch_icdm25.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a>
-						<mark class="highlight-blue"><strong> ]</strong></mark>
-					</li>
-				</ul>
-
-				<p class="">[C17] <strong>PyTorch-based Geometric Learning with Non-CUDA Processing Units: Experiences
-						from Intel Gaudi-v2 HPUs</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span> and Kijung
-						Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>KCC 2025 [ </strong></mark><a
-							href="https://arxiv.org/abs/2507.01031"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/bokveizen/gaudi-geometric-learning/"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong> |
-							</strong></mark><a href="https://bokveizen.github.io/bib/NIKgeo_kcc25.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong> ]</strong></mark></li>
-				</ul>
-
-				<p class="">[C16] <strong>RL4CO: an Extensive Reinforcement
-						Learning for Combinatorial Optimization Benchmark</strong></p>
-				<ul class="bulleted-list">
-					<!-- <li style="list-style-type:disc">Federico Berto*, Chuanbo Hua*, Junyoung Park*, Laurin Luttmann*, Yining
-					Ma, <span style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Jiarui Wang, Haoran
-					Ye, Minsu Kim, Sanghyeok Choi, Zepeda Gast, Andre Hottung, Jianan Zhou, Jieyi Bi, Yu Hu, Fei Liu,
-					Hyeonah Kim, Jiwoo Son, Haeyeon Kim, Davide Angioni, Wouter Kool, Zhiguang Cao, Jie Zhang, Kijung
-					Shin, Cathy Wu, Sungsoo Ahn, Guojie Song, Changhyun Kwon, Lin Xie, and Jinkyoo Park</li> -->
-					<li style="list-style-type:disc">
-						Federico Berto*, Chuanbo Hua*, Junyoung Park*, Laurin Luttmann*, Yining Ma, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Jiarui Wang, Haoran
-						Ye,
-						<span class="more-authors"></span>
-						<span class="hidden-authors" style="display: none;">
-							Minsu Kim, Sanghyeok Choi, Zepeda Gast, Andre Hottung, Jianan Zhou, Jieyi Bi, Yu Hu, Fei
-							Liu, Hyeonah Kim, Jiwoo Son, Haeyeon Kim, Davide Angioni, Wouter Kool, Zhiguang Cao, Jie
-							Zhang,
-							Kijung Shin, Cathy Wu, Sungsoo Ahn, Guojie Song, Changhyun Kwon, Lin Xie, and Jinkyoo Park
-						</span>
-						<button class="show-more-button" onclick="showMoreLess()">and 22 other authors</button>
-					</li>
-
-					<script>
-						function showMoreLess() {
-							var hiddenAuthors = document.querySelector('.hidden-authors');
-							var moreAuthors = document.querySelector('.more-authors');
-							var button = document.querySelector('.show-more-button');
-
-							if (hiddenAuthors.style.display === "none") {
-								hiddenAuthors.style.display = "inline";
-								moreAuthors.style.display = "none";
-								button.textContent = "Show less";
-							} else {
-								hiddenAuthors.style.display = "none";
-								moreAuthors.style.display = "none";
-								button.textContent = "and 22 other authors";
-							}
-						}
-					</script>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>KDD 2025 (Oral)
-								[ </strong></mark><a href="https://arxiv.org/abs/2306.17100"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/ai4co/rl4co"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong>
-								| </strong></mark><a href="https://bokveizen.github.io/bib/rl4co_kdd25.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong>
-								]</strong></mark></li>
-				</ul>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc"><em><strong><mark class="highlight-blue">(Datasets and Benchmarks
-									Track)</mark></strong></em></li>
-				</ul>
-
-				<p class="">[C15] <strong>Mitigating Over-Squashing in Graph Neural Networks by Spectrum-Preserving
-						Sparsification</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Langzhang Liang, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Zixing Song, Zenglin
-						Xu, Shirui Pan, and Kijung
-						Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>ICML 2025 [ </strong></mark><a
-							href="https://arxiv.org/abs/2506.16110"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/Jinx-byebye/GOKU"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong> |
-							</strong></mark><a href="https://bokveizen.github.io/bib/GOKU_icml25.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong> ]</strong></mark></li>
-				</ul>
-
-				<p class="">[C14] <strong>TiGer: Self-Supervised Purification for Time-evolving Graphs</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Hyeonsoo Jo, Jongha Lee, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>PAKDD 2025
-								[ </strong></mark><a href="https://arxiv.org/abs/2503.06990"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/HyeonsooJo/TiGer"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://bokveizen.github.io/bib/tiger_pakdd25.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong> ]</strong></mark></li>
-				</ul>
-
-				<p class="">[C13] <strong>DiffIM: Differentiable Influence Minimization with Surrogate Modeling and
-						Continuous Relaxation</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Junghun Lee, Hyunju Kim, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Jihoon Ko, Kijung
-						Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>AAAI 2025 [ </strong></mark><a
-							href="https://arxiv.org/abs/2502.01031"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/junghunl/DiffIM"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong> |
-							</strong></mark><a href="https://bokveizen.github.io/bib/DiffIM_aaai25.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong> ]</strong></mark></li>
-				</ul>
-				<p class="">[C12] <strong>On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New
-						Measure, and Applications</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Hyeonsoo Jo*, Hyunjin Hwang*, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Soo Yong Lee,
-						Chanyoung
-						Park, and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>KDD 2025
-								[ </strong></mark><a href="https://arxiv.org/abs/2501.05015"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/HyeonsooJo/Resources-for-HideNSeek"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://bokveizen.github.io/bib/hidenseek_kdd25.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong> ]</strong></mark></li>
-				</ul>
-				<p id="a63d77ff-67a0-4eeb-853b-7bf91d76dfda" class="">[J4] <strong>A Survey on Hypergraph Mining:
-						Patterns,
-						Tools, and Generators</strong></p>
-				<ul id="11b33634-2cff-4820-8a2c-f082e5b1cf89" class="bulleted-list">
-					<li style="list-style-type:disc">Geon Lee*, <span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu*</strong></span>, Tina Eliassi-Rad, and Kijung Shin</li>
-				</ul>
-				<ul id="5a48e037-db41-49a1-a441-8825d7be90de" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ACM Computing Surveys (CSUR) 2025 [
-							</mark></strong><a href="https://arxiv.org/abs/2401.08878"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://bokveizen.github.io/bib/HGsurvey_csur25.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p class="">[J3] <strong>Estimating Simplet Counts via Sampling</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Hyunju Kim*, Heechan Moon*, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Jihoon Ko, and Kijung
-						Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>The VLDB Journal 2025 [
-							</strong></mark><a href="https://bokveizen.github.io/papers/SpltCnt_vldb25.pdf"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/hhyy0401/simplet_counting"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong> |
-							</strong></mark><a href="https://bokveizen.github.io/bib/SpltCnt_vldb25.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong> ]</strong></mark></li>
-				</ul>
-				<ul id="c8877d62-266b-4e63-b8df-e34b34693df5" class="bulleted-list">
-					<li style="list-style-type:disc"><em><strong><mark class="highlight-blue">(Journal
-									Extension of <a
-										href="#b0510b4c-569a-4fd9-895c-ca1136611b7c">[C3]</a>)</mark></strong></em></li>
-				</ul>
-				<p class="">[W1] <strong>On Training-Test (Mis)alignment in Unsupervised Combinatorial Optimization:
-						Observation, Empirical Exploration, and Analysis</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span> and Kijung
-						Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>ICML 2025 [ </strong></mark><a
-							href="https://arxiv.org/abs/2506.16732"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/bokveizen/uco_derand"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong> |
-							</strong></mark><a href="https://bokveizen.github.io/bib/UCO_align_icml25_put.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong> ]</strong></mark></li>
-				</ul>
-				<ul id="c8877d62-266b-4e63-b8df-e34b34693df5" class="bulleted-list">
-					<li style="list-style-type:disc"><em><strong><mark class="highlight-blue">(Workshop on Test-Time
-									Adaptation)</mark></strong></em></li>
-				</ul>
-
-				<h2 id="publications-2024" class="publication-year">2024</h2>
-				<p class="">[C11] <strong>Rethinking Reconstruction-based Graph-Level Anomaly Detection: Limitations and
-						a
-						Simple Remedy</strong></p>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc">Sunwoo Kim, Soo Yong Lee, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Shinhwan Kang,
-						Kyungho
-						Kim, Jaemin Yoo,
-						and Kijung Shin</li>
-				</ul>
-				<ul class="bulleted-list">
-					<li style="list-style-type:disc"><mark class="highlight-blue"><strong>NeurIPS 2024
-								[ </strong></mark><a href="https://arxiv.org/abs/2410.20366"><mark
-								class="highlight-blue"><strong>paper</strong></mark></a><mark
-							class="highlight-blue"><strong> | </strong></mark><a
-							href="https://github.com/kswoo97/GLAD_MUSE"><mark
-								class="highlight-blue"><strong>code</strong></mark></a><mark
-							class="highlight-blue"><strong>
-								| </strong></mark><a href="https://bokveizen.github.io/bib/muse_neurips24.txt"><mark
-								class="highlight-blue"><strong>bib</strong></mark></a><mark
-							class="highlight-blue"><strong>
-								]</strong></mark></li>
-				</ul>
-				<p id="b9cd8371-62c5-4c27-bc4d-ec668a37cb07" class="">[C10] <strong>Tackling Prevalent Conditions in
-						Unsupervised Combinatorial Optimization: Cardinality, Minimum, Covering, and More</strong></p>
-				<ul id="db944478-c4aa-481f-960a-3183dec8c9b2" class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, Hyeonsoo Jo, Soo Yong Lee, Sungsoo Ahn, and Kijung Shin</li>
-				</ul>
-				<ul id="0a81f859-6079-4a73-bbfe-426380e2341a" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ICML 2024 [ </mark></strong><a
-							href="https://arxiv.org/abs/2405.08424"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://github.com/ai4co/unsupervised-CO-ucom2"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/bib/ucom2_icml24.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p id="dbd205c2-f828-4dea-ad9b-254cd228919f" class="">[C9] <strong>Feature Distribution on Graph
-						Topology
-						Mediates the Effect of Graph Convolution: Homophily Perspective</strong></p>
-				<ul id="ea89a1ce-e6bb-4da8-87d6-ec3b9b69bafe" class="bulleted-list">
-					<li style="list-style-type:disc">Soo Yong Lee, Sunwoo Kim, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Jaemin Yoo, Jiliang
-						Tang,
-						and Kijung Shin</li>
-				</ul>
-				<ul id="ced4d58b-63d2-4868-bdcc-e2905206120d" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ICML 2024 [ </mark></strong><a
-							href="https://arxiv.org/abs/2402.04621"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a
-							href="https://github.com/syleeheal/AX-Dependence-Mediate-Graph-Conv"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/bib/AXhomoph_icml24.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p id="f7cc1f1e-fb43-4078-ba65-97eff290f8ae" class="">[C8] <strong>HypeBoy: Generative Self-Supervised
-						Representation Learning on Hypergraphs</strong></p>
-				<ul id="eba6400e-8b78-4207-a66d-58dcbb35f05a" class="bulleted-list">
-					<li style="list-style-type:disc">Sunwoo Kim, Shinhwan Kang, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, Soo Yong Lee, Jaemin
-						Yoo,
-						and Kijung Shin</li>
-				</ul>
-				<ul id="c3493797-15cb-46f5-87a8-83dc343234b7" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ICLR 2024 [ </mark></strong><a
-							href="https://arxiv.org/abs/2404.00638"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://github.com/kswoo97/hypeboy"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/bib/hypeboy_iclr24.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<h2 id="publications-2023" class="publication-year">2023</h2>
-				<p id="6bad08a9-8f2a-41cb-ad54-b5cc4da1c61c" class="">[C7] <strong>Robust Graph Clustering via Meta
-						Weighting for Noisy Graphs</strong></p>
-				<ul id="4bb21d87-0368-453c-bd9c-0174266b164a" class="bulleted-list">
-					<li style="list-style-type:disc">Hyeonsoo Jo, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, and Kijung Shin</li>
-				</ul>
-				<ul id="f3056c43-74ea-42f4-81d1-0b3bdcfb5136" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">CIKM 2023 [ </mark></strong><a
-							href="https://arxiv.org/abs/2311.00322"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://github.com/HyeonsooJo/MetaGC"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/slides/metaGC_cikm23.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://bokveizen.github.io/videos/metaGC_cikm23.mp4"><strong><mark
-									class="highlight-blue">video</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://bokveizen.github.io/bib/metaGC_cikm23.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p id="80c2e003-a8da-48ad-8c88-920960c177d8" class="">[C6] <strong>On Improving the Cohesiveness of
-						Graphs
-						by Merging Nodes: Formulation, Analysis, and Algorithms</strong></p>
-				<ul id="642878e4-5a33-4127-875f-991ae7c8ad0a" class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span> and Kijung Shin</li>
-				</ul>
-				<ul id="48170e8f-80cf-4884-8da3-a6dca469bcb3" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">KDD 2023 [ </mark></strong><a
-							href="https://arxiv.org/abs/2306.06368"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://github.com/bokveizen/cohesive-truss-merge"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/slides/truss_kdd23.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://youtu.be/eqouia5ruvk"><strong><mark
-									class="highlight-blue">video</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://bokveizen.github.io/bib/merge_kdd23.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p id="783068a7-43e6-44fd-b9a4-fcdb8336ce9e" class="">[C5] <strong>How Transitive Are Real-World Group
-						Interactions? - Measurement and Reproduction</strong></p>
-				<ul id="64b2e095-b15b-47ce-9593-af9ba1097884" class="bulleted-list">
-					<li style="list-style-type:disc">Sunwoo Kim, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, Minyoung Choe, Jaemin Yoo, and Kijung Shin</li>
-				</ul>
-				<ul id="d66c3816-849d-4f29-b90f-e73e5c1e4064" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">KDD 2023 [ </mark></strong><a
-							href="https://arxiv.org/abs/2306.02358"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://github.com/kswoo97/hypertrans"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a
-							href="https://bokveizen.github.io/slides/transitivity_kdd23.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://youtu.be/u5exUDYi-UE"><strong><mark
-									class="highlight-blue">video</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a
-							href="https://bokveizen.github.io/bib/transitivity_kdd23.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p id="0b2edf88-5239-41bc-a1e4-cb33bba194ee" class="">[C4] <strong>Towards Deep Attention in Graph
-						Neural
-						Networks: Problems and Remedies</strong></p>
-				<ul id="2f613a31-9468-4570-98e2-1c07403746be" class="bulleted-list">
-					<li style="list-style-type:disc">Soo Yong Lee, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, Jaemin Yoo, and Kijung Shin</li>
-				</ul>
-				<ul id="8ecd9c0c-631f-419d-91fd-72f01f800cbe" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ICML 2023 [ </mark></strong><a
-							href="https://arxiv.org/abs/2306.02376"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://github.com/syleeheal/AERO-GNN"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/slides/aero_icml23.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://youtu.be/LbTuet6K-so"><strong><mark
-									class="highlight-blue">video</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://bokveizen.github.io/bib/AEROGNN_icml23.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p id="b0510b4c-569a-4fd9-895c-ca1136611b7c" class="">[C3] <strong>Characterization of Simplicial
-						Complexes
-						by Counting Simplets Beyond Four Nodes</strong></p>
-				<ul id="07c24bbe-9d02-4a5a-9fae-a1e6301b0d7f" class="bulleted-list">
-					<li style="list-style-type:disc">Hyunju Kim, Jihoon Ko, <span
-							style="border-bottom:0.05em solid"><strong>Fanchen Bu</strong></span>, and Kijung Shin</li>
-				</ul>
-				<ul id="74bbfffe-b116-4c26-9780-e3df6c9cb53b" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">TheWebConf (WWW) 2023 [
-							</mark></strong><strong><a href="https://arxiv.org/abs/2302.05505"><mark
-									class="highlight-blue">paper </mark></a></strong><strong><mark
-								class="highlight-blue">|
-							</mark></strong><strong><a href="https://github.com/hhyy0401/SC3"><mark
-									class="highlight-blue">code </mark></a></strong><strong><mark
-								class="highlight-blue">|
-							</mark></strong><a href="https://bokveizen.github.io/slides/simplet_www23.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://youtu.be/xIP9lz-UtEI"><strong><mark
-									class="highlight-blue">video</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><strong><a href="https://bokveizen.github.io/bib/SC3_www23.txt"><mark
-									class="highlight-blue">bib</mark></a></strong><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p id="e964dbc3-33de-41f3-9c8d-40c333ce1bef" class="">[J2] <strong>Interplay between Topology and Edge
-						Weights in Real-World Graphs: Concepts, Patterns, and an Algorithm</strong></p>
-				<ul id="8d100989-a91f-4827-87fb-e1d05656a3df" class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, Shinhwan Kang, and Kijung Shin</li>
-				</ul>
-				<ul id="8a427df7-ba97-4a07-b614-441a4d700056" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">Data Mining and Knowledge
-								Discovery (DAMI) 2023 [ </mark></strong><a
-							href="https://arxiv.org/abs/2305.09083"><strong><mark
-									class="highlight-blue">paper</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a
-							href="https://github.com/bokveizen/topology-edge-weight-interplay"><strong><mark
-									class="highlight-blue">code</mark></strong></a><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a href="https://bokveizen.github.io/slides/pear_dami23.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://bokveizen.github.io/bib/PEAR_dami23.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<ul id="c8877d62-266b-4e63-b8df-e34b34693df5" class="bulleted-list">
-					<li style="list-style-type:disc"><em><strong><mark class="highlight-blue">(ECML PKDD 2023 Journal
-									Track)</mark></strong></em></li>
-				</ul>
-				<p id="6c18c610-1a33-4366-9c62-3681aeee2dc7" class="">[J1] <strong>Hypercore Decomposition for
-						Non-Fragile
-						Hyperedges: Concepts, Algorithms, Observations, and Applications</strong></p>
-				<ul id="7f0bc880-d71c-4bdc-80c1-9878856c8e62" class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span>, Geon Lee, and Kijung Shin</li>
-				</ul>
-				<ul id="e851fc25-a738-4fc9-a26f-b435921202ae" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">Data Mining and Knowledge
-								Discovery (DAMI) 2023 [ </mark></strong><strong><a
-								href="https://arxiv.org/abs/2301.08440"><mark
-									class="highlight-blue">paper</mark></a></strong><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><strong><a href="https://github.com/bokveizen/non-fragile-hypercore"><mark
-									class="highlight-blue">code</mark></a></strong><strong><mark class="highlight-blue">
-								|
-							</mark></strong><a
-							href="https://bokveizen.github.io/slides/hypercore_dami23.pdf"><strong><mark
-									class="highlight-blue">slides</mark></strong></a><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><a href="https://bokveizen.github.io/bib/hypercore_dami23.txt"><strong><mark
-									class="highlight-blue">bib</mark></strong></a><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<ul id="9d26263c-f81a-4235-a018-3c69dec902fb" class="bulleted-list">
-					<li style="list-style-type:disc"><em><strong><mark class="highlight-blue">(ECML PKDD 2023 Journal
-									Track)</mark></strong></em></li>
-				</ul>
-				<h2 id="publications-2022" class="publication-year">2022</h2>
-				<p id="d5110ff0-90a5-431f-b0e3-08d7fd82aa5e" class="">[C2] <strong>Feedback Gradient Descent: Efficient
-						and
-						Stable Optimization with Orthogonality for DNNs</strong></p>
-				<ul id="00f67c3a-0840-49db-bba4-45827bb91154" class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span> and Dong Eui Chang</li>
-				</ul>
-				<ul id="ff405283-ee3b-4865-8986-71f9d23a01c2" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">AAAI 2022 [
-							</mark></strong><strong><a href="https://arxiv.org/abs/2205.08385"><mark
-									class="highlight-blue">paper</mark></a></strong><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><strong><a
-								href="https://github.com/bokveizen/Feedback-Gradient-Descent"><mark
-									class="highlight-blue">code</mark></a></strong><strong><mark class="highlight-blue">
-								|
-							</mark></strong><strong><a href="https://bokveizen.github.io/bib/FGD_aaai22.txt"><mark
-									class="highlight-blue">bib</mark></a></strong><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<h2 id="publications-2020" class="publication-year">2020</h2>
-				<p id="634b5f37-7ed0-4298-8dd3-731a896949d2" class="">[C1] <strong>Double Prioritized State Recycled
-						Experience Replay</strong></p>
-				<ul id="1000eeaf-055b-4ed6-82e9-c52dd640eaa5" class="bulleted-list">
-					<li style="list-style-type:disc"><span style="border-bottom:0.05em solid"><strong>Fanchen
-								Bu</strong></span> and Dong Eui Chang</li>
-				</ul>
-				<ul id="5c3b2628-227c-418c-9e67-29b129034b51" class="bulleted-list">
-					<li style="list-style-type:disc"><strong><mark class="highlight-blue">ICCE-Asia 2020 [
-							</mark></strong><strong><a href="https://arxiv.org/abs/2007.03961"><mark
-									class="highlight-blue">paper</mark></a></strong><strong><mark
-								class="highlight-blue"> |
-							</mark></strong><strong><a href="https://github.com/bokveizen/DPSR"><mark
-									class="highlight-blue">code</mark></a></strong><strong><mark class="highlight-blue">
-								|
-							</mark></strong><strong><a href="https://bokveizen.github.io/bib/DPSR_icceasia20.txt"><mark
-									class="highlight-blue">bib</mark></a></strong><strong><mark class="highlight-blue">
-								]</mark></strong></li>
-				</ul>
-				<p id="af2357e9-c42c-431f-81cc-7bd8adf36ebc" class="">
-				</p>
-				<hr id="ad21e984-ca23-4fdc-8bcc-791dfd12d93c" />
-			</section>
-			<section id="languages">
-				<h1 id="c2f638f9-9cae-4345-aae8-2b10033cd1e0" class="">Languages</h1>
-				<h3 id="9a63cefa-827e-4b60-b270-4f08f4b07bee" class="">Chinese</h3>
-				<p id="e08cec51-d4e1-4bfb-8b2a-9e3d50889c1c" class="">Native </p>
-				<ul id="13fafebf-9d20-4c2a-af43-47854639f228" class="bulleted-list">
-					<li style="list-style-type:disc">Native: <a
-							href="https://en.wikipedia.org/wiki/Mandarin_Chinese">Mandarin [普通話]</a>, <a
-							href="https://en.wikipedia.org/wiki/Wu_Chinese">Wu Chinese [吳語]</a></li>
-				</ul>
-				<ul id="bc4ff61f-8731-49c7-b55e-81e887918b04" class="bulleted-list">
-					<li style="list-style-type:disc">Intermediate: <a
-							href="https://en.wikipedia.org/wiki/Cantonese">Cantonese [粵語]</a></li>
-				</ul>
-				<ul id="d5c3e0c9-1b38-408a-8278-6f9b141b39ce" class="bulleted-list">
-					<li style="list-style-type:disc">Elementary: <a href="https://en.wikipedia.org/wiki/Hokkien">Hokkien
-							[閩南語]</a></li>
-				</ul>
-				<h3 id="298dca36-61fb-4cc9-99ff-3f7f8046a8ae" class="">English</h3>
-				<p id="1c2cb69a-4e7c-4ffa-9f54-ebe4cf47c8cd" class="">Advanced</p>
-				<ul id="bc7aa1bb-b252-4c59-8c9f-fb9bd9648333" class="bulleted-list">
-					<li style="list-style-type:disc">IELTS 7.5</li>
-				</ul>
-				<ul id="e71c574f-8a9b-444e-a714-725aef329317" class="bulleted-list">
-					<li style="list-style-type:disc">GRE 333</li>
-				</ul>
-				<h3 id="9e532d9a-a959-4453-838c-d0757b77e392" class="">Korean</h3>
-				<p id="732b800e-a5fa-418c-a3a9-71411a93d2af" class="">Intermediate</p>
-				<p id="ebc49b3b-1ba6-45bd-83d3-99ff0a6dc546" class="">
-				</p>
-				<h3 id="italian-language" class="">Italian</h3>
-				<p id="italian-desc" class="">Elementary</p>
-				<p id="italian-break" class=""></p>
-				<hr id="" />
-			</section>
-			<section id="academic-services">
-				<h1 id="" class="">Academic Services</h1>
-				<p id="" class="">[C11] <strong>International Conference on Learning Representations
-						(ICLR)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026 - 2027</li>
-					<li style="list-style-type:disc">Note: Selected as one of the <a
-							href="https://iclr.cc/Conferences/2026/ProgramCommittee#top-200-reviewers">top reviewers</a>
-						(top 200) in ICLR 2026 </li>
-				</ul>
-				<p id="" class="">[C10] <strong>AAAI Conference on Artificial Intelligence
-						(AAAI)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026 - 2027</li>
-				</ul>
-				<p id="" class="">[C9] <strong>ACM International Conference on Information and Knowledge Management
-						(CIKM)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025 - 2026</li>
-					<li style="list-style-type:disc">Session Chair: 2025</li>
-				</ul>
-				<p id="" class="">[C8] <strong>Conference on Neural Information Processing Systems
-						(NeurIPS)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025 - 2026</li>
-				</ul>
-				<p id="" class="">[C7] <strong>International Conference on Machine Learning
-						(ICML)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025 - 2027</li>
-					<li style="list-style-type:disc">Note: Selected as a <a
-							href="https://icml.cc/Conferences/2026/ProgramCommittee#gold">Gold reviewer</a> (top 25%) in ICML
-						2026 </li>
-				</ul>
-				<p id="" class="">[C6] <strong>Pacific-Asia Conference on Knowledge Discovery and Data Mining
-						(PAKDD)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Workshop Organizer: 2025 (<a
-							href="https://pakdd-glfm-2025.github.io/">GLFM</a>)</li>
-				</ul>
-				<p id="" class="">[C5] <strong>ACM Web Conference
-						(TheWebConf/WWW)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025 - 2027</li>
-				</ul>
-				<p id="" class="">[C4] <strong>Learning on Graphs Conference
-						(LoG)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2024, 2026</li>
-					<li style="list-style-type:disc">Note: Selected as one of the <a
-							href="https://log2024.logconference.org/program-committee/#-top-reviewers">top reviewers</a>
-						(top 32) in LoG
-						2024 </li>
-				</ul>
-				<p id="" class="">[C3] <strong>European Conference on Machine Learning and Principles and Practice of
-						Knowledge Discovery in Databases
-						(ECML PKDD)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2024</li>
-				</ul>
-				<p id="" class="">[C2] <strong>Asian Conference on Machine Learning
-						(ACML)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2024 - 2026</li>
-				</ul>
-				<p id="" class="">[C1] <strong>ACM SIGKDD International Conference on
-						Knowledge Discovery and Data Mining (KDD)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2024 - 2027</li>
-					<li style="list-style-type:disc">Note: Selected as one of the <a
-							href="https://kdd2026.kdd.org/kdd-best-reviewers/">best reviewers</a> (top 407) in KDD
-						2026 (both August and February Cycles) </li>
-					<li style="list-style-type:disc">Note: Selected as one of the <a
-							href="https://kdd.org/kdd2025/research-track-program-committee/">outstanding reviewers</a>
-						(top 10%) in KDD
-						2025 (both August and February Cycles) </li>
-				</ul>
-				<p id="" class="">[J16] <strong>Progress in Artificial Intelligence</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026</li>
-				</ul>
-				<p id="" class="">[J15] <strong>Transactions on Machine Learning Research (TMLR)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026</li>
-				</ul>
-				<p id="" class="">[J14] <strong>Data Mining and Knowledge Discovery (DAMI)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026</li>
-				</ul>
-				<p id="" class="">[J13] <strong>Machine Learning</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026</li>
-				</ul>
-				<p id="" class="">[J12] <strong>IEEE Transactions on Knowledge and Data Engineering (TKDE)
-				</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026</li>
-				</ul>
-				<p id="" class="">[J11] <strong>Journal of Network and Systems Management</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026</li>
-				</ul>
-				<p id="" class="">[J10] <strong>PLoS One</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2026</li>
-				</ul>
-				<p id="" class="">[J9] <strong>Neural Processing Letters</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025</li>
-				</ul>
-				<p id="" class="">[J8] <strong>VLDB Journal</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025 - 2026</li>
-				</ul>
-				<p id="" class="">[J7] <strong>Computational and Mathematical Organization Theory</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025</li>
-				</ul>
-				<p id="" class="">[J6] <strong>Scientific Reports</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025</li>
-				</ul>
-				<p id="" class="">[J5] <strong>IEEE Transactions on Pattern Analysis and Machine Intelligence
-						(TPAMI)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2025 - 2026</li>
-				</ul>
-				<p id="" class="">[J4] <strong>International Journal of Machine Learning and Cybernetics
-						(IJMLC)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2024</li>
-				</ul>
-				<p id="" class="">[J3] <strong>IEEE Transactions on Network Science and Engineering (TNSE)</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2024, 2026</li>
-				</ul>
-				<p id="" class="">[J2] <strong>Journal of Supercomputing</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2024 - 2025</li>
-				</ul>
-				<p id="" class="">[J1] <strong>Big Data Research</strong></p>
-				<ul id="" class="bulleted-list">
-					<li style="list-style-type:disc">Reviewer: 2024</li>
-				</ul>
-				<hr id="56b29400-b58a-407a-9325-2526f6f99c71" />
-			</section>
-			<section id="favorite-music">
-				<h1 id="ea4f17bb-280d-43c6-b700-74c7b2628cdf" class="">Favorite Music</h1>
-				<blockquote id="76f91e02-8d64-46a4-bf50-7bfa6b51721e" class=""><strong>The links are on
-					</strong><strong><a href="https://music.youtube.com/">Youtube Music</a></strong></blockquote>
-				<ul id="018b9508-4850-472d-8fda-7a71fa5f85cd" class="bulleted-list">
-					<li><strong>Chopin&#x27;s Nocturnes</strong> by <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_njigVx4j8DCSJwQ2QwQ2G8fXRmOuRJCms&amp;feature=share">Arthur
-							Rubinstein</a> / <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_kjRwdC_80zhg7O0WTMDuxGMjH90HUtEXw">Claudio
-							Arrau</a> / <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_mfk-mWrg5JU5QEBwj-ulZdl_MF9E7ZQmI">Đặng
-							Thái Sơn</a></li>
-					<li><strong>Chopin&#x27;s Piano Concertos </strong>by <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_kiNFojL4XWJLLEIx_8s5iXnnkXLgLkvF4">Arthur
-							Rubinstein</a> / <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_l7e583MqYElE0cOgO2-WlnWA-uAWMqHBE">Yundi
-							Li [李雲迪]</a> / <a
-							href="https://music.youtube.com/playlist?list=PLCRIIeog3pi50V6_UDLwqQQNnw7sNCdpE">Seong-Jin
-							Cho
-							[조성진]</a></li>
-					<li><strong>Chinese traditional music</strong> by <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_lwb0lZaYIrP9TZ0K_5e_G_1XX7gkksgNc">National
-							Cinema Symphony Orchestra [中國廣播電影交響樂團]</a></li>
-					<li><strong>Mandopop </strong>by <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_k1fdIXUO-P5mOZXdMEwR5Hl4wrlUg1RqA&amp;feature=share">David
-							Tao [陶喆]</a> / <a
-							href="https://music.youtube.com/playlist?list=PLCRIIeog3pi5ldmCWxaDOGPDrelZs3Uy_&amp;feature=share">Jay
-							Chou [周傑倫]</a></li>
-					<li><strong>Cantopop </strong>by <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_l5kQRWufWv2yymQSG1zzRZcMZS6NtNjYU">Hins
-							Cheung [張敬軒]</a> / <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_k2DHaYaBcsv7hU_TuQDCxXdnmlhBnnGY8">Janice
-							Vidal [衛蘭]</a></li>
-					<li><strong>Korean ballades </strong>by <a
-							href="https://music.youtube.com/playlist?list=PLuMuHAJh9g_P59QyqoaUCWD3xwav_oadF">Si-Kyung
-							Sung
-							[성시경]</a> / <a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_kdDEJh4IXvrGIVrWxoIxIR1wtwkymcjeQ">Kwang-Seok
-							Kim [김광석]</a> / <a
-							href="https://music.youtube.com/channel/UCazoNZzjhpe0-Pg8Z5HTxvw?si=JiuECxhoUsGf0y4l">Bum-Soo
-							Kim [김범수] </a> / <a
-							href="https://music.youtube.com/channel/UCilAuvkUapX8ndJY_98CFiw">Ye-Joon Lee [이예준]</a>
-					</li>
-					<li><strong>Japanese Enka</strong> by
-						<a
-							href="https://music.youtube.com/playlist?list=PLCRIIeog3pi43c6cWR4IStxzRs6283q61&amp;feature=share">
-							Teresa Teng [テレサ・テン; 鄧麗君]</a> /
-						<a
-							href="https://music.youtube.com/playlist?list=PLCRIIeog3pi6UetNBgNIzFPc31uh5ffBP">
-							Shinichi Mori [森 進一]</a> /
-						<a
-							href="https://music.youtube.com/playlist?list=OLAK5uy_maQ--0JYoNDgPPM4xVA2KabhJxowRUseA">
-							Masako Mori [森 昌子]</a> /
-						<a
-							href="https://music.youtube.com/channel/UCQf61LgTyrQiYSYKvh3wOPw?si=xpJQA8vvRQ1LbniZ">
-							Hibari Misora [美空ひばり]</a>
-					</li>
-					<li><strong>Pop songs</strong> by
-						<a href="https://music.youtube.com/channel/UCZn4r7heNOPY-C43YIywnVA?si=QDSF-bKQMWN6z_ky">Bruno Mars</a> /
-						<a href="https://music.youtube.com/channel/UClmXPfaYhXOYsNn_QUyheWQ?si=yGIX07QeXoi4Vk3j">Ed Sheeran</a> /
-						<a href="https://music.youtube.com/channel/UCRw0x9_EfawqmgDI2IgQLLg?si=A_atsL7zY-1IyGWw">Adele</a> /
-						<a href="https://music.youtube.com/channel/UCFTaSsjx_HiiQrkPXUPiWBg?si=UEC-qZNuIz4U2RW_">Celine Dion</a> /
-						<a href="https://music.youtube.com/channel/UCKRnq8aBOCanYlffje7HyvA?si=7XD1CDgtv-T3s6Ej">Mariah Carey</a> 
-						<!-- / -->
-						<!-- <a href="https://music.youtube.com/channel/UCeKDV9JgivrXehVluw5bKFA?si=Euc9mwE6Wq9uvvMa">SZA</a> -->
-					</li>
-				</ul>
-				<p id="67a8ddc9-74ad-4cef-a074-752bbadf07c3" class="">
-				</p>
-				<hr id="d80c8c30-9734-4722-a79d-7f9c7af686e0" />
-			</section>
-			<h1 id="20203e87-3239-4221-935a-e1c1265bac39" class="">Useful Tools and Websites</h1>
-			<ul id="0c38739b-529d-4df6-bbb1-290d676dadc5" class="bulleted-list">
-				<li><a href="https://efotinis.neocities.org/deskpins/">DeskPins</a>: a tool for making a window topmost
-				</li>
-				<li><a href="https://github.com/microsoft/PowerToys">Microsoft PowerToys</a>: a set of utilities for
-					power users to tune and streamline their Windows experience for greater productivity</li>
-				<li><a href="https://www.jam-software.com/treesize">TreeSize Free</a>: disk space analyzer</li>
-				<li><a href="https://www.voidtools.com/">Everything</a>: a tool for searching files</li>
-				<li><a href="https://acronymify.com/">Acronymify</a>: automatic acronym generator</li>
-				<li><a href="https://search.linggle.com/">Linggle</a>: language reference search engines</li>
-				<!-- <li><a href="https://www.reddit.com/r/AcademicBiblical/">Academic Biblical Studies (Reddit)</a>: a -->
-					<!-- subreddit for discussion of early Judaism and Christianity in a scholarly context</li> -->
-				<li><a href="https://chord-chart-studio.netlify.app/app">Chord Chart Studio</a>: an online chord chart
-					rendering platform</li>
-				<li><a href="https://hedwiggggg.github.io/ugrip/">UGrip</a>: PDF downloader for chords on Ultimate
-					Guitar </li>
-				<li>Two Youtube channels for classical music analysis and appreciation:
-					<ul id="bac3a17d-958e-480a-82c6-794b84fe1233" class="bulleted-list">
-						<li><a href="https://www.youtube.com/@gregniemczuk">gregniemczuk_official</a>: Polish pianist
-							Grzegorz Niemczuk</li>
-						<li><a href="https://www.youtube.com/@SonataSecrets">Sonata Secrets</a>: Swedish pianist Henrik
-							Kilhamn</li>
-					</ul>
-				</li>
-				<li><a href="https://www.youtube.com/@MangoldProject">MangoldProject</a>: a Youtube channel teaching
-					piano/keyboard skills with music theory</li>
-				<li><a href="https://gdoc2md.com/">gdoc2md</a>: a tool for converting Google Docs to Markdown</li>
-				<li><a href="https://www.nayuki.io/page/qr-code-generator-library">QR Code generator</a>: a tool for generating QR codes</li>
-				<li><a href="https://vocalremover.org/pitch">Audio Speed and Pitch Changer</a>: changes pitch and tempo of music</li>
-				<li><a href="https://nicechord.com/metro3/">Nicechord Metro</a>: an online metronome tool</li>
-				<li><a href="https://nicechord.com/chordfinder/">Nicechord Chord Finder</a>: a tool for identifying notes in a given chord</li>
-				<li><a href="https://nimtools.com/youtube-playlist-generator">YouTube Playlist Generator</a>: a tool for creating YouTube playlists</li>
-			</ul>
-			<p id="14a9a7f9-7e18-4045-9867-42ff72fa6966" class="">
-			</p>
-			<hr id="6487828c-b72f-453b-af54-0f9dd63373aa" />
-			<h1 id="3d7c9991-37d1-4009-9640-c3d6c2780de2" class="">Miscellanea</h1>
-			<ul id="1fb75420-458c-46c5-b1ad-f14ee983d76c" class="bulleted-list">
-				<li>I am active on <a href="https://math.stackexchange.com/users/823641/vezen-bu">Mathematics Stack
-						Exchange</a> (a math Q&amp;A website)</li>
-				<li>My MBTI is <a href="https://www.16personalities.com/profiles/a1dd0b8a1f27b">Assertive Executive
-						(ESTJ-A)</a></li>
-				<li>I play <a href="https://en.wikipedia.org/wiki/League_of_Legends">League of Legends</a> (since Season
-					2, year 2011)
-					<ul id="700b8476-d7d5-4870-9c41-cb0d9065662d" class="bulleted-list">
-						<li>My highest tier was solo-rank Master in both Chinese and Korean servers</li>
-					</ul>
-				</li>
-				<li>I play <a href="https://en.wikipedia.org/wiki/Japanese_mahjong">Japanese riichi mahjong</a>
-					<ul id="75ad9f50-8cc1-445d-a8d9-f850ff9238b3" class="bulleted-list">
-						<li>My highest tier was 4-Dan (四段) in Tenhou (天鳳) and Master (雀豪) in Mahjong Soul (雀魂)</li>
-					</ul>
-				</li>
-			</ul>
-			<p id="851e455f-b6c0-45f6-a0ac-8100c26516b4" class="">
-			</p>
-		</div>
-	</article><span class="sans" style="font-size:14px;padding-top:2em"></span>
-</body>
-
-</html>
+<section id="news"><h2>Recent news</h2><a href="#AEROBAT_iclr27"><span>Dec 2026</span><div>Our paper on causal behavioral evaluation of AI agents was accepted at ICLR 2027.</div></a><a href="#Problem2Graph_arxiv26"><span>Dec 2026</span><div>We released Problem2Graph, a dataset of 324 problems and their graph formulations.</div></a><a href="#research-experience"><span>2026</span><div>I visited KTH Royal Institute of Technology to work with Aristides Gionis.</div></a></section>
+<section id="publications"><h2 id="7e43ded4-f3ad-41da-a8b3-71d4f932e7f1">Publications</h2>
+<div class="filters" hidden>
+<input type="search" aria-label="Search publications" placeholder="Search titles, authors, venues…">
+<select aria-label="Publication type"><option value="">All types</option><option value="C">Conference</option><option value="J">Journal</option><option value="P">Preprint</option><option value="W">Workshop</option></select>
+<select aria-label="Year"><option value="">All years</option><option>2027</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2020</option></select>
+<button id="clear">Clear</button></div>
+<div class="meta"><output>33 works</output> · * Equal contribution · <a href="https://www.semanticscholar.org/author/Fanchen-Bu/2065674134">Semantic Scholar ↗</a></div>
+<div class="year" data-year="2027"><h3 id="publications-2027">2027</h3><article id="AEROBAT_iclr27" data-type="C" data-search="International Conference on Learning Representations (ICLR) 2027.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c23" class="number" href="#AEROBAT_iclr27" aria-label="Permanent link to C23">[C23]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2608.10030">Causal Behavioral Evaluation of AI Agents at Scale via Automated Behavioral Science</a></h4>
+    <div class="authors">Soo Yong Lee*, Jongha Lee*, Jaewan Chun, Hyunjin Hwang, <strong>Fanchen Bu</strong>, Dongyeong Hwang, Ziv Ben-Zion, Taekwan Kim, Denny Borsboom, Jaemin Yoo, and Kijung Shin</div>
+    <div class="resources"><span title="International Conference on Learning Representations (ICLR) 2027.">ICLR 2027</span><a href="https://arxiv.org/abs/2608.10030">Paper</a><a href="https://github.com/syleeheal/AEROBAT">Code</a>
+    <a class="bib" href="bib/AEROBAT_iclr27.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{lee2027causal,
+  title={Causal Behavioral Evaluation of AI Agents at Scale via Automated Behavioral Science},
+  author={Lee, Soo Yong and Lee, Jongha and Chun, Jaewan and Hwang, Hyunjin and Bu, Fanchen and Hwang, Dongyeong and Ben-Zion, Ziv and Kim, Taekwan and Borsboom, Denny and Yoo, Jaemin and Shin, Kijung},
+  booktitle={ICLR},
+  year={2027}
+}</pre><a download href="bib/AEROBAT_iclr27.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="distance_decaying_core_kdd27" data-type="C" data-search="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2027.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c22" class="number" href="#distance_decaying_core_kdd27" aria-label="Permanent link to C22">[C22]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2612.23693">Distance-Decaying Core Decomposition</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Atsushi Miyauchi, Yeongho Kim, Jaewan Chun, Kijung Shin, and Francesco Bonchi</div>
+    <div class="resources"><span title="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2027.">KDD 2027</span><a href="https://arxiv.org/abs/2612.23693">Paper</a><a href="https://github.com/bokveizen/distance-decaying-core">Code</a>
+    <a class="bib" href="bib/distance_decaying_core_kdd27.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{bu2027distance,
+  title={Distance-Decaying Core Decomposition},
+  author={Bu, Fanchen and Miyauchi, Atsushi and Kim, Yeongho and Chun, Jaewan and Shin, Kijung and Bonchi, Francesco},
+  booktitle={KDD},
+  year={2027}
+}</pre><a download href="bib/distance_decaying_core_kdd27.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article></div><div class="year" data-year="2026"><h3 id="publications-2026">2026</h3><article id="AI_agent_societies_kdd26" data-type="C" data-search="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2026. (Blue Sky Ideas Track)  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c21" class="number" href="#AI_agent_societies_kdd26" aria-label="Permanent link to C21">[C21]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2611.25404">Toward a Science of AI Agent Societies</a></h4>
+    <div class="authors">Geon Lee*, <strong>Fanchen Bu</strong>*, Soo Yong Lee*, Sunwoo Kim, and Kijung Shin</div>
+    <div class="resources"><span title="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2026. (Blue Sky Ideas Track)">KDD 2026 (Blue Sky Ideas Track)</span><a href="https://arxiv.org/abs/2611.25404">Paper</a>
+    <a class="bib" href="bib/AI_agent_societies_kdd26.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{lee2026toward,
+  title={Toward a Science of AI Agent Societies},
+  author={Lee, Geon and Bu, Fanchen and Lee, Soo Yong and Kim, Sunwoo and Shin, Kijung},
+  booktitle={KDD},
+  year={2026},
+  note={Blue Sky Ideas Track}
+}</pre><a download href="bib/AI_agent_societies_kdd26.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="epgm_kais26" data-type="J" data-search="Knowledge and Information Systems (KAIS) 2026.  Journal" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-j7" class="number" href="#epgm_kais26" aria-label="Permanent link to J7">[J7]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="papers/epgm_kais26.pdf">Edge Probability Graph Models Beyond Edge Independency: Concepts, Analyses, and Algorithms</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Ruochen Yang, Paul Bogdan, and Kijung Shin</div>
+    <div class="resources"><span title="Knowledge and Information Systems (KAIS) 2026.">Knowledge and Information Systems (KAIS) 2026</span><a href="papers/epgm_kais26.pdf">Paper</a><a href="https://github.com/bokveizen/edge-probability-graph-model">Code</a><a href="https://doi.org/10.1007/s10115-026-02939-3">DOI</a>
+    <a class="bib" href="bib/epgm_kais26.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@article{Bu2026EPGM,
+  title={Edge Probability Graph Models Beyond Edge Independency: Concepts, Analyses, and Algorithms},
+  author={Bu, Fanchen and Yang, Ruochen and Bogdan, Paul and Shin, Kijung},
+  journal={Knowledge and Information Systems},
+  volume={68},
+  pages={321},
+  year={2026},
+  publisher={Springer},
+  doi={10.1007/s10115-026-02939-3},
+  url={https://doi.org/10.1007/s10115-026-02939-3}
+}</pre><a download href="bib/epgm_kais26.txt">Download BibTeX</a></template>
+    <div class="notes">Journal Extension of <a href="#publication-c20">[C20]</a> · Invited as one of the best-ranked papers of ICDM 2025</div></div></article><article id="HG_cent_csur26" data-type="J" data-search="ACM Computing Surveys (CSUR) 2026.  Journal" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-j6" class="number" href="#HG_cent_csur26" aria-label="Permanent link to J6">[J6]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2512.00107">A Survey on Centrality and Importance Measures in Hypergraphs: Categorization and Empirical Insights</a></h4>
+    <div class="authors">Jaewan Chun*, <strong>Fanchen Bu</strong>*, Yeongho Kim, Atsushi Miyauchi, Francesco Bonchi, and Kijung Shin</div>
+    <div class="resources"><span title="ACM Computing Surveys (CSUR) 2026.">ACM Computing Surveys (CSUR) 2026</span><a href="https://arxiv.org/abs/2512.00107">Paper</a><a href="https://github.com/jaewan01/hypergraph-centrality-survey">Code</a>
+    <a class="bib" href="bib/HG_cent_csur26.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@article{chun2026survey,
+  title={A Survey on Centrality and Importance Measures in Hypergraphs: Categorization and Empirical Insights},
+  author={Chun, Jaewan and Bu, Fanchen and Kim, Yeongho and Miyauchi, Atsushi and Bonchi, Francesco and Shin, Kijung},
+  journal={ACM Computing Surveys},
+  year={2026}
+}</pre><a download href="bib/HG_cent_csur26.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="LightGCNpp_tors26" data-type="J" data-search="ACM Transactions on Recommender Systems (TORS) 2026.  Journal" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-j5" class="number" href="#LightGCNpp_tors26" aria-label="Permanent link to J5">[J5]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="papers/LightGCNpp_tors26.pdf">Revisiting LightGCN: Unexpected Inflexibility, Inconsistency, and A Remedy Towards Improved Recommendation</a></h4>
+    <div class="authors">Geon Lee, Kyungho Kim, <strong>Fanchen Bu</strong>, Langzhang Liang, and Kijung Shin</div>
+    <div class="resources"><span title="ACM Transactions on Recommender Systems (TORS) 2026.">ACM Transactions on Recommender Systems (TORS) 2026</span><a href="papers/LightGCNpp_tors26.pdf">Paper</a><a href="https://github.com/geon0325/LightGCNpp">Code</a><a href="https://doi.org/10.1145/3760763">DOI</a>
+    <a class="bib" href="bib/LightGCNpp_tors26.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@article{Lee2026LightGCNpp,
+  title={Revisiting LightGCN: Unexpected Inflexibility, Inconsistency, and A Remedy Towards Improved Recommendation},
+  author={Lee, Geon and Kim, Kyungho and Bu, Fanchen and Liang, Langzhang and Shin, Kijung},
+  journal={ACM Transactions on Recommender Systems},
+  volume={4},
+  number={4},
+  pages={1--26},
+  year={2026},
+  month={July},
+  doi={10.1145/3760763},
+  url={https://doi.org/10.1145/3760763},
+}</pre><a download href="bib/LightGCNpp_tors26.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="Problem2Graph_arxiv26" data-type="P" data-search="arXiv:2612.26508.  Preprint" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-p2" class="number" href="#Problem2Graph_arxiv26" aria-label="Permanent link to P2">[P2]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2612.26508">Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Soo Yong Lee, and Kijung Shin</div>
+    <div class="resources"><span title="arXiv:2612.26508.">arXiv:2612.26508</span><a href="https://arxiv.org/abs/2612.26508">Paper</a><a href="https://github.com/Problem2Graph/problem2graph">Code</a><a href="https://problem2graph.github.io/">Website</a><a href="https://github.com/Problem2Graph/problem2graph/releases/tag/v1.0.2">Dataset</a>
+    <a class="bib" href="bib/Problem2Graph_arxiv26.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@misc{bu2026problem2graph,
+  title={{Problem2Graph}: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations},
+  author={Bu, Fanchen and Lee, Soo Yong and Shin, Kijung},
+  year={2026},
+  eprint={2612.26508},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL}
+}</pre><a download href="bib/Problem2Graph_arxiv26.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="Higher_Order_Reasons_arxiv26" data-type="P" data-search="arXiv:2610.07981.  Preprint" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-p1" class="number" href="#Higher_Order_Reasons_arxiv26" aria-label="Permanent link to P1">[P1]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2610.07981">Do Higher-Order Models Win for Higher-Order Reasons? Rethinking Performance Gains in Hypergraph Learning</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Fan Li, Geon Lee, Sunwoo Kim, Xiaoyang Wang, Renaud Lambiotte, and Kijung Shin</div>
+    <div class="resources"><span title="arXiv:2610.07981.">arXiv:2610.07981</span><a href="https://arxiv.org/abs/2610.07981">Paper</a><a href="https://anonymous.4open.science/r/HO-perf-attribution/">Code</a>
+    <a class="bib" href="bib/Higher_Order_Reasons_arxiv26.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@misc{bu2026higherorder,
+  title={Do Higher-Order Models Win for Higher-Order Reasons? Rethinking Performance Gains in Hypergraph Learning},
+  author={Bu, Fanchen and Li, Fan and Lee, Geon and Kim, Sunwoo and Wang, Xiaoyang and Lambiotte, Renaud and Shin, Kijung},
+  year={2026},
+  eprint={2610.07981},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG}
+}</pre><a download href="bib/Higher_Order_Reasons_arxiv26.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article></div><div class="year" data-year="2025"><h3 id="publications-2025">2025</h3><article id="epgm_icdm25" data-type="C" data-search="IEEE International Conference on Data Mining (ICDM) 2025.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c20" class="number" href="#epgm_icdm25" aria-label="Permanent link to C20">[C20]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2405.16726">Edge Probability Graph Models Beyond Edge Independency: Concepts, Analyses, and Algorithms</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Ruochen Yang, Paul Bogdan, and Kijung Shin</div>
+    <div class="resources"><span title="IEEE International Conference on Data Mining (ICDM) 2025.">ICDM 2025</span><a href="https://arxiv.org/abs/2405.16726">Paper</a><a href="https://github.com/bokveizen/edge-probability-graph-model">Code</a><a href="slides/EPGM_icdm25.pdf">Slides</a><a href="https://www.youtube.com/watch?v=thzdlthFFZk">Video</a>
+    <a class="bib" href="bib/epgm_icdm25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Bu2025EPGM,
+  title={Edge Probability Graph Models Beyond Edge Independency: Concepts, Analyses, and Algorithms}, 
+  author={Bu, Fanchen and Yang, Ruochen and Bogdan, Paul and Shin, Kijung},
+  booktitle={ICDM},
+  year={2025}
+}</pre><a download href="bib/epgm_icdm25.txt">Download BibTeX</a></template>
+    <div class="notes">Journal Extension in KAIS 2026 <a href="#publication-j7">[J7]</a></div></div></article><article id="anchor_icdm25" data-type="C" data-search="IEEE International Conference on Data Mining (ICDM) 2025.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c19" class="number" href="#anchor_icdm25" aria-label="Permanent link to C19">[C19]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2509.20762">Identifying Group Anchors in Real-World Group Interactions Under Label Scarcity</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Geon Lee, Minyoung Choe, and Kijung Shin</div>
+    <div class="resources"><span title="IEEE International Conference on Data Mining (ICDM) 2025.">ICDM 2025</span><a href="https://arxiv.org/abs/2509.20762">Paper</a><a href="https://github.com/bokveizen/anchor_radar">Code</a><a href="slides/anchor_icdm25.pdf">Slides</a><a href="https://www.youtube.com/watch?v=wzcjLBKfMzQ">Video</a>
+    <a class="bib" href="bib/anchor_icdm25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Bu2025Anchor,
+  title={Identifying Group Anchors in Real-World Group Interactions Under Label Scarcity}, 
+  author={Bu, Fanchen and Lee, Geon and Choe, Minyoung and Shin, Kijung},
+  booktitle={ICDM},
+  year={2025}
+}</pre><a download href="bib/anchor_icdm25.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="HyperSearch_icdm25" data-type="C" data-search="IEEE International Conference on Data Mining (ICDM) 2025.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c18" class="number" href="#HyperSearch_icdm25" aria-label="Permanent link to C18">[C18]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2510.17153">HyperSearch: Prediction of New Hyperedges through Unconstrained yet Efficient Search</a></h4>
+    <div class="authors">Hyunjin Choo, <strong>Fanchen Bu</strong>, Hyunjin Hwang, Young-Gyu Yoon, and Kijung Shin</div>
+    <div class="resources"><span title="IEEE International Conference on Data Mining (ICDM) 2025.">ICDM 2025</span><a href="https://arxiv.org/abs/2510.17153">Paper</a><a href="https://github.com/jin-choo/HyperSearch">Code</a><a href="slides/hypersearch_icdm25.pdf">Slides</a><a href="https://www.youtube.com/watch?v=GaJ6FiYRQus">Video</a>
+    <a class="bib" href="bib/HyperSearch_icdm25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Choo2025HyperSearch,
+  title={HyperSearch: Prediction of New Hyperedges through Unconstrained yet Efficient Search}, 
+  author={Choo, Hyunjin and Bu, Fanchen and Hwang, Hyunjin and Yoon, Young-Gyu and Shin, Kijung},
+  booktitle={ICDM},
+  year={2025}
+}</pre><a download href="bib/HyperSearch_icdm25.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="NIKgeo_kcc25" data-type="C" data-search="Korea Computer Congress (KCC) 2025.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c17" class="number" href="#NIKgeo_kcc25" aria-label="Permanent link to C17">[C17]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2507.01031">PyTorch-based Geometric Learning with Non-CUDA Processing Units: Experiences from Intel Gaudi-v2 HPUs</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong> and Kijung Shin</div>
+    <div class="resources"><span title="Korea Computer Congress (KCC) 2025.">KCC 2025</span><a href="https://arxiv.org/abs/2507.01031">Paper</a><a href="https://github.com/bokveizen/gaudi-geometric-learning/">Code</a>
+    <a class="bib" href="bib/NIKgeo_kcc25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Bu2025NIKGeoLearning,
+  title={PyTorch-based Geometric Learning with Non-CUDA Processing Units: Experiences from Intel Gaudi-v2 HPUs},
+  author={Bu, Fanchen and Shin, Kijung},
+  booktitle={KCC},
+  year={2025}
+}</pre><a download href="bib/NIKgeo_kcc25.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="rl4co_kdd25" data-type="C" data-search="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2025. (Oral)  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c16" class="number" href="#rl4co_kdd25" aria-label="Permanent link to C16">[C16]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2306.17100">RL4CO: an Extensive Reinforcement Learning for Combinatorial Optimization Benchmark</a></h4>
+    <div class="authors">Federico Berto*, Chuanbo Hua*, Junyoung Park*, Laurin Luttmann*, Yining Ma, <strong>Fanchen Bu</strong>, Jiarui Wang, Haoran Ye, Minsu Kim, Sanghyeok Choi, Zepeda Gast, Andre Hottung, Jianan Zhou, Jieyi Bi, Yu Hu, Fei Liu, Hyeonah Kim, Jiwoo Son, Haeyeon Kim, Davide Angioni, Wouter Kool, Zhiguang Cao, Jie Zhang, Kijung Shin, Cathy Wu, Sungsoo Ahn, Guojie Song, Changhyun Kwon, Lin Xie, and Jinkyoo Park</div>
+    <div class="resources"><span title="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2025. (Oral)">KDD 2025 (Oral)</span><a href="https://arxiv.org/abs/2306.17100">Paper</a><a href="https://github.com/ai4co/rl4co">Code</a>
+    <a class="bib" href="bib/rl4co_kdd25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Berto2025RL4CO,
+    title={{RL4CO: an Extensive Reinforcement Learning for Combinatorial Optimization Benchmark}},
+    author={Federico Berto and Chuanbo Hua and Junyoung Park and Laurin Luttmann and Yining Ma and Fanchen Bu and Jiarui Wang and Haoran Ye and Minsu Kim and Sanghyeok Choi and Zepeda Gast and Andre Hottung and Jianan Zhou and Jieyi Bi and Yu Hu and Fei Liu and Hyeonah Kim and Jiwoo Son and Haeyeon Kim and Davide Angioni and Wouter Kool and Zhiguang Cao and Jie Zhang and Kijung Shin and Cathy Wu and Sungsoo Ahn and Guojie Song and Changhyun Kwon and Lin Xie and Jinkyoo Park},
+    booktitle={KDD},
+    year={2025},
+}</pre><a download href="bib/rl4co_kdd25.txt">Download BibTeX</a></template>
+    <div class="notes">Datasets and Benchmarks Track</div></div></article><article id="GOKU_icml25" data-type="C" data-search="International Conference on Machine Learning (ICML) 2025.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c15" class="number" href="#GOKU_icml25" aria-label="Permanent link to C15">[C15]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2506.16110">Mitigating Over-Squashing in Graph Neural Networks by Spectrum-Preserving Sparsification</a></h4>
+    <div class="authors">Langzhang Liang, <strong>Fanchen Bu</strong>, Zixing Song, Zenglin Xu, Shirui Pan, and Kijung Shin</div>
+    <div class="resources"><span title="International Conference on Machine Learning (ICML) 2025.">ICML 2025</span><a href="https://arxiv.org/abs/2506.16110">Paper</a><a href="https://github.com/Jinx-byebye/GOKU">Code</a>
+    <a class="bib" href="bib/GOKU_icml25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Liang2025GOKU,
+  title={Mitigating Over-Squashing in Graph Neural Networks by Spectrum-Preserving Sparsification}, 
+  author={Liang, Langzhang and Bu, Fanchen and Song, Zixing and Xu, Zenglin and Pan, Shirui and Shin, Kijung},
+  booktitle={ICML},
+  year={2025}
+}</pre><a download href="bib/GOKU_icml25.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="tiger_pakdd25" data-type="C" data-search="Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD) 2025.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c14" class="number" href="#tiger_pakdd25" aria-label="Permanent link to C14">[C14]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2503.06990">TiGer: Self-Supervised Purification for Time-evolving Graphs</a></h4>
+    <div class="authors">Hyeonsoo Jo, Jongha Lee, <strong>Fanchen Bu</strong>, and Kijung Shin</div>
+    <div class="resources"><span title="Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD) 2025.">PAKDD 2025</span><a href="https://arxiv.org/abs/2503.06990">Paper</a><a href="https://github.com/HyeonsooJo/TiGer">Code</a>
+    <a class="bib" href="bib/tiger_pakdd25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Jo2025Tiger,
+  title={TiGer: Self-Supervised Purification for Time-evolving Graphs},
+  author={Jo, Hyeonsoo and Lee, Jongha and Bu, Fanchen and Shin, Kijung},
+  booktitle={PAKDD},
+  year={2025}
+}</pre><a download href="bib/tiger_pakdd25.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="DiffIM_aaai25" data-type="C" data-search="AAAI Conference on Artificial Intelligence (AAAI) 2025.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c13" class="number" href="#DiffIM_aaai25" aria-label="Permanent link to C13">[C13]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2502.01031">DiffIM: Differentiable Influence Minimization with Surrogate Modeling and Continuous Relaxation</a></h4>
+    <div class="authors">Junghun Lee, Hyunju Kim, <strong>Fanchen Bu</strong>, Jihoon Ko, Kijung Shin</div>
+    <div class="resources"><span title="AAAI Conference on Artificial Intelligence (AAAI) 2025.">AAAI 2025</span><a href="https://arxiv.org/abs/2502.01031">Paper</a><a href="https://github.com/junghunl/DiffIM">Code</a>
+    <a class="bib" href="bib/DiffIM_aaai25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Lee2025DiffIM,
+  title={DiffIM: Differentiable Influence Minimization with Surrogate Modeling and Continuous Relaxation},
+  author={Lee, Junghun and Kim, Hyunju and Bu, Fanchen and Ko, Jihoon and Shin, Kijung},
+  booktitle={AAAI},
+  year={2025}  
+}</pre><a download href="bib/DiffIM_aaai25.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="hidenseek_kdd25" data-type="C" data-search="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2025.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c12" class="number" href="#hidenseek_kdd25" aria-label="Permanent link to C12">[C12]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2501.05015">On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications</a></h4>
+    <div class="authors">Hyeonsoo Jo*, Hyunjin Hwang*, <strong>Fanchen Bu</strong>, Soo Yong Lee, Chanyoung Park, and Kijung Shin</div>
+    <div class="resources"><span title="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2025.">KDD 2025</span><a href="https://arxiv.org/abs/2501.05015">Paper</a><a href="https://github.com/HyeonsooJo/Resources-for-HideNSeek">Code</a>
+    <a class="bib" href="bib/hidenseek_kdd25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Jo2025HIDENSEEK,
+  title={On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications},
+  author={Jo, Hyeonsoo and Hwang, Hyunjin and Bu, Fanchen and Lee, Soo Yong and Park, Chanyoung and Shin, Kijung},
+  booktitle={KDD},
+  year={2025}
+}</pre><a download href="bib/hidenseek_kdd25.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="HGsurvey_csur25" data-type="J" data-search="ACM Computing Surveys (CSUR) 2025.  Journal" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-j4" class="number" href="#HGsurvey_csur25" aria-label="Permanent link to J4">[J4]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2401.08878">A Survey on Hypergraph Mining: Patterns, Tools, and Generators</a></h4>
+    <div class="authors">Geon Lee*, <strong>Fanchen Bu</strong>*, Tina Eliassi-Rad, and Kijung Shin</div>
+    <div class="resources"><span title="ACM Computing Surveys (CSUR) 2025.">ACM Computing Surveys (CSUR) 2025</span><a href="https://arxiv.org/abs/2401.08878">Paper</a>
+    <a class="bib" href="bib/HGsurvey_csur25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@article{Lee2025HGsurvey,
+  title={A Survey on Hypergraph Mining: Patterns, Tools, and Generators},
+  author={Lee, Geon and Bu, Fanchen and Eliassi-Rad, Tina and Shin, Kijung},
+  journal={ACM Computing Surveys},
+  volume={57},
+  number={8},
+  pages={1--36},
+  year={2025}  
+}</pre><a download href="bib/HGsurvey_csur25.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="SpltCnt_vldb25" data-type="J" data-search="The VLDB Journal 2025.  Journal" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-j3" class="number" href="#SpltCnt_vldb25" aria-label="Permanent link to J3">[J3]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="papers/SpltCnt_vldb25.pdf">Estimating Simplet Counts via Sampling</a></h4>
+    <div class="authors">Hyunju Kim*, Heechan Moon*, <strong>Fanchen Bu</strong>, Jihoon Ko, and Kijung Shin</div>
+    <div class="resources"><span title="The VLDB Journal 2025.">The VLDB Journal 2025</span><a href="papers/SpltCnt_vldb25.pdf">Paper</a><a href="https://github.com/hhyy0401/simplet_counting">Code</a><a href="https://doi.org/10.1007/s00778-024-00890-9">DOI</a>
+    <a class="bib" href="bib/SpltCnt_vldb25.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@article{Kim2025SimpletCount,
+  title={Estimating Simplet Counts via Sampling},
+  author={Kim, Hyunju and Moon, Heechan and Bu, Fanchen and Ko, Jihoon and Shin, Kijung},
+  journal={The VLDB Journal},
+  volume={34},
+  number={2},
+  pages={1 - 26},
+  year={2025},
+  publisher={Springer}
+}</pre><a download href="bib/SpltCnt_vldb25.txt">Download BibTeX</a></template>
+    <div class="notes">Journal Extension of <a href="#b0510b4c-569a-4fd9-895c-ca1136611b7c">[C3]</a></div></div></article><article id="UCO_align_icml25_put" data-type="W" data-search="Workshop on Test-Time Adaptation @ International Conference on Machine Learning (ICML) 2025.  Workshop" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-w1" class="number" href="#UCO_align_icml25_put" aria-label="Permanent link to W1">[W1]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2506.16732">On Training-Test (Mis)alignment in Unsupervised Combinatorial Optimization: Observation, Empirical Exploration, and Analysis</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong> and Kijung Shin</div>
+    <div class="resources"><span title="Workshop on Test-Time Adaptation @ International Conference on Machine Learning (ICML) 2025.">ICML 2025</span><a href="https://arxiv.org/abs/2506.16732">Paper</a><a href="https://github.com/bokveizen/uco_derand">Code</a>
+    <a class="bib" href="bib/UCO_align_icml25_put.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Bu2025UCOAlign,
+  title={On Training-Test (Mis)alignment in Unsupervised Combinatorial Optimization: Observation, Empirical Exploration, and Analysis},
+  author={Bu, Fanchen and Shin, Kijung},
+  booktitle={ICML Workshop on Test-Time Adaptation},
+  year={2025}
+}</pre><a download href="bib/UCO_align_icml25_put.txt">Download BibTeX</a></template>
+    <div class="notes">Workshop on Test-Time Adaptation</div></div></article></div><div class="year" data-year="2024"><h3 id="publications-2024">2024</h3><article id="muse_neurips24" data-type="C" data-search="Conference on Neural Information Processing Systems (NeurIPS) 2024.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c11" class="number" href="#muse_neurips24" aria-label="Permanent link to C11">[C11]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2410.20366">Rethinking Reconstruction-based Graph-Level Anomaly Detection: Limitations and a Simple Remedy</a></h4>
+    <div class="authors">Sunwoo Kim, Soo Yong Lee, <strong>Fanchen Bu</strong>, Shinhwan Kang, Kyungho Kim, Jaemin Yoo, and Kijung Shin</div>
+    <div class="resources"><span title="Conference on Neural Information Processing Systems (NeurIPS) 2024.">NeurIPS 2024</span><a href="https://arxiv.org/abs/2410.20366">Paper</a><a href="https://github.com/kswoo97/GLAD_MUSE">Code</a>
+    <a class="bib" href="bib/muse_neurips24.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Kim2024MUSE,
+  title={Rethinking Reconstruction-based Graph-Level Anomaly Detection: Limitations and a Simple Remedy},
+  author={Kim, Sunwoo and Lee, Soo Yong and Bu, Fanchen and Kang, Shinhwan and Kim, Kyungho and Yoo, Jaemin and Shin, Kijung},
+  booktitle={NeurIPS},
+  year={2024}
+}</pre><a download href="bib/muse_neurips24.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="ucom2_icml24" data-type="C" data-search="International Conference on Machine Learning (ICML) 2024.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c10" class="number" href="#ucom2_icml24" aria-label="Permanent link to C10">[C10]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2405.08424">Tackling Prevalent Conditions in Unsupervised Combinatorial Optimization: Cardinality, Minimum, Covering, and More</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Hyeonsoo Jo, Soo Yong Lee, Sungsoo Ahn, and Kijung Shin</div>
+    <div class="resources"><span title="International Conference on Machine Learning (ICML) 2024.">ICML 2024</span><a href="https://arxiv.org/abs/2405.08424">Paper</a><a href="https://github.com/ai4co/unsupervised-CO-ucom2">Code</a>
+    <a class="bib" href="bib/ucom2_icml24.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Bu2024UCom2,
+  title={Tackling Prevalent Conditions in Unsupervised Combinatorial Optimization: Cardinality, Minimum, Covering, and More},
+  author={Bu, Fanchen and Jo, Hyeonsoo and Lee, Soo Yong and Ahn, Sungsoo and Shin, Kijung},
+  booktitle={ICML},
+  year={2024}
+}</pre><a download href="bib/ucom2_icml24.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="AXhomoph_icml24" data-type="C" data-search="International Conference on Machine Learning (ICML) 2024.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c9" class="number" href="#AXhomoph_icml24" aria-label="Permanent link to C9">[C9]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2402.04621">Feature Distribution on Graph Topology Mediates the Effect of Graph Convolution: Homophily Perspective</a></h4>
+    <div class="authors">Soo Yong Lee, Sunwoo Kim, <strong>Fanchen Bu</strong>, Jaemin Yoo, Jiliang Tang, and Kijung Shin</div>
+    <div class="resources"><span title="International Conference on Machine Learning (ICML) 2024.">ICML 2024</span><a href="https://arxiv.org/abs/2402.04621">Paper</a><a href="https://github.com/syleeheal/AX-Dependence-Mediate-Graph-Conv">Code</a>
+    <a class="bib" href="bib/AXhomoph_icml24.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Lee2024AXhomophily,
+  title={Feature Distribution on Graph Topology Mediates the Effect of Graph Convolution: Homophily Perspective}, 
+  author={Lee, Soo Yong and Kim, Sunwoo and Bu, Fanchen and Yoo, Jaemin and Tang, Jiliang and Shin, Kijung},
+  booktitle={ICML},
+  year={2024}
+}</pre><a download href="bib/AXhomoph_icml24.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="hypeboy_iclr24" data-type="C" data-search="International Conference on Learning Representations (ICLR) 2024.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c8" class="number" href="#hypeboy_iclr24" aria-label="Permanent link to C8">[C8]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2404.00638">HypeBoy: Generative Self-Supervised Representation Learning on Hypergraphs</a></h4>
+    <div class="authors">Sunwoo Kim, Shinhwan Kang, <strong>Fanchen Bu</strong>, Soo Yong Lee, Jaemin Yoo, and Kijung Shin</div>
+    <div class="resources"><span title="International Conference on Learning Representations (ICLR) 2024.">ICLR 2024</span><a href="https://arxiv.org/abs/2404.00638">Paper</a><a href="https://github.com/kswoo97/hypeboy">Code</a>
+    <a class="bib" href="bib/hypeboy_iclr24.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Kim2024HypeBoy,
+  title={{H}ype{B}oy: Generative Self-Supervised Representation Learning on Hypergraphs},
+  author={Kim, Sunwoo and Kang, Shinhwan and Bu, Fanchen and Lee, Soo Yong and Yoo, Jaemin and Shin, Kijung},
+  booktitle={ICLR},
+  year={2024}
+}</pre><a download href="bib/hypeboy_iclr24.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article></div><div class="year" data-year="2023"><h3 id="publications-2023">2023</h3><article id="metaGC_cikm23" data-type="C" data-search="ACM International Conference on Information and Knowledge Management (CIKM) 2023.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c7" class="number" href="#metaGC_cikm23" aria-label="Permanent link to C7">[C7]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2311.00322">Robust Graph Clustering via Meta Weighting for Noisy Graphs</a></h4>
+    <div class="authors">Hyeonsoo Jo, <strong>Fanchen Bu</strong>, and Kijung Shin</div>
+    <div class="resources"><span title="ACM International Conference on Information and Knowledge Management (CIKM) 2023.">CIKM 2023</span><a href="https://arxiv.org/abs/2311.00322">Paper</a><a href="https://github.com/HyeonsooJo/MetaGC">Code</a><a href="slides/metaGC_cikm23.pdf">Slides</a><a href="videos/metaGC_cikm23.mp4">Video</a>
+    <a class="bib" href="bib/metaGC_cikm23.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Jo2023RobustClustering,
+  title={Robust Graph Clustering via Meta Weighting for Noisy Graphs},
+  author={Jo, Hyeonsoo and Bu, Fanchen and Shin, Kijung},
+  booktitle={CIKM},
+  year={2023}
+}</pre><a download href="bib/metaGC_cikm23.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="merge_kdd23" data-type="C" data-search="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2023.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c6" class="number" href="#merge_kdd23" aria-label="Permanent link to C6">[C6]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2306.06368">On Improving the Cohesiveness of Graphs by Merging Nodes: Formulation, Analysis, and Algorithms</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong> and Kijung Shin</div>
+    <div class="resources"><span title="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2023.">KDD 2023</span><a href="https://arxiv.org/abs/2306.06368">Paper</a><a href="https://github.com/bokveizen/cohesive-truss-merge">Code</a><a href="slides/truss_kdd23.pdf">Slides</a><a href="https://youtu.be/eqouia5ruvk">Video</a>
+    <a class="bib" href="bib/merge_kdd23.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Bu2023TrussMerge,
+  title={On Improving the Cohesiveness of Graphs by Merging Nodes: Formulation, Analysis, and Algorithms},
+  author={Bu, Fanchen and Shin, Kijung},
+  booktitle={KDD},
+  year={2023}
+}</pre><a download href="bib/merge_kdd23.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="transitivity_kdd23" data-type="C" data-search="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2023.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c5" class="number" href="#transitivity_kdd23" aria-label="Permanent link to C5">[C5]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2306.02358">How Transitive Are Real-World Group Interactions? - Measurement and Reproduction</a></h4>
+    <div class="authors">Sunwoo Kim, <strong>Fanchen Bu</strong>, Minyoung Choe, Jaemin Yoo, and Kijung Shin</div>
+    <div class="resources"><span title="ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2023.">KDD 2023</span><a href="https://arxiv.org/abs/2306.02358">Paper</a><a href="https://github.com/kswoo97/hypertrans">Code</a><a href="slides/transitivity_kdd23.pdf">Slides</a><a href="https://youtu.be/u5exUDYi-UE">Video</a>
+    <a class="bib" href="bib/transitivity_kdd23.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Kim2023Transitivity,
+  title={How Transitive Are Real-World Group Interactions? - Measurement and Reproduction},
+  author={Kim, Sunwoo and Bu, Fanchen and Choe, Minyoung and Yoo, Jaemin and Shin, Kijung},
+  booktitle={KDD},
+  year={2023}
+}</pre><a download href="bib/transitivity_kdd23.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="AEROGNN_icml23" data-type="C" data-search="International Conference on Machine Learning (ICML) 2023.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c4" class="number" href="#AEROGNN_icml23" aria-label="Permanent link to C4">[C4]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2306.02376">Towards Deep Attention in Graph Neural Networks: Problems and Remedies</a></h4>
+    <div class="authors">Soo Yong Lee, <strong>Fanchen Bu</strong>, Jaemin Yoo, and Kijung Shin</div>
+    <div class="resources"><span title="International Conference on Machine Learning (ICML) 2023.">ICML 2023</span><a href="https://arxiv.org/abs/2306.02376">Paper</a><a href="https://github.com/syleeheal/AERO-GNN">Code</a><a href="slides/aero_icml23.pdf">Slides</a><a href="https://youtu.be/LbTuet6K-so">Video</a>
+    <a class="bib" href="bib/AEROGNN_icml23.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Lee2023AEROGNN,
+  title={Towards Deep Attention in Graph Neural Networks: Problems and Remedies},
+  author={Lee, Soo Yong and Bu, Fanchen and Yoo, Jaemin and Shin, Kijung},
+  booktitle={ICML},
+  year={2023}
+}</pre><a download href="bib/AEROGNN_icml23.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="SC3_www23" data-type="C" data-search="ACM Web Conference (WWW) 2023.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="b0510b4c-569a-4fd9-895c-ca1136611b7c" class="number" href="#SC3_www23" aria-label="Permanent link to C3">[C3]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2302.05505">Characterization of Simplicial Complexes by Counting Simplets Beyond Four Nodes</a></h4>
+    <div class="authors">Hyunju Kim, Jihoon Ko, <strong>Fanchen Bu</strong>, and Kijung Shin</div>
+    <div class="resources"><span title="ACM Web Conference (WWW) 2023.">TheWebConf (WWW) 2023</span><a href="https://arxiv.org/abs/2302.05505">Paper</a><a href="https://github.com/hhyy0401/SC3">Code</a><a href="slides/simplet_www23.pdf">Slides</a><a href="https://youtu.be/xIP9lz-UtEI">Video</a>
+    <a class="bib" href="bib/SC3_www23.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Kim2023SC3,
+  title={Characterization of Simplicial Complexes by Counting Simplets Beyond Four Nodes},
+  author={Kim, Hyunju and Ko, Jihoon and Bu, Fanchen and Shin, Kijung},
+  booktitle={theWebConf (WWW)},
+  year={2023}
+}</pre><a download href="bib/SC3_www23.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article><article id="PEAR_dami23" data-type="J" data-search="Data Mining and Knowledge Discovery (DAMI) 2023.  Journal" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-j2" class="number" href="#PEAR_dami23" aria-label="Permanent link to J2">[J2]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2305.09083">Interplay between Topology and Edge Weights in Real-World Graphs: Concepts, Patterns, and an Algorithm</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Shinhwan Kang, and Kijung Shin</div>
+    <div class="resources"><span title="Data Mining and Knowledge Discovery (DAMI) 2023.">Data Mining and Knowledge Discovery (DAMI) 2023</span><a href="https://arxiv.org/abs/2305.09083">Paper</a><a href="https://github.com/bokveizen/topology-edge-weight-interplay">Code</a><a href="slides/pear_dami23.pdf">Slides</a>
+    <a class="bib" href="bib/PEAR_dami23.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@article{Bu2023Interplay,
+  title={Interplay Between Topology and Edge Weights in Real-World Graphs: Concepts, Patterns, and an Algorithm},
+  author={Bu, Fanchen and Kang, Shinhwan and Shin, Kijung},
+  journal={Data Mining and Knowledge Discovery},
+  year={2023},
+  volume={37},
+  pages={2139 - 2191},
+  publisher={Springer}
+}</pre><a download href="bib/PEAR_dami23.txt">Download BibTeX</a></template>
+    <div class="notes">ECML PKDD 2023 Journal Track</div></div></article><article id="hypercore_dami23" data-type="J" data-search="Data Mining and Knowledge Discovery (DAMI) 2023.  Journal" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-j1" class="number" href="#hypercore_dami23" aria-label="Permanent link to J1">[J1]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2301.08440">Hypercore Decomposition for Non-Fragile Hyperedges: Concepts, Algorithms, Observations, and Applications</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong>, Geon Lee, and Kijung Shin</div>
+    <div class="resources"><span title="Data Mining and Knowledge Discovery (DAMI) 2023.">Data Mining and Knowledge Discovery (DAMI) 2023</span><a href="https://arxiv.org/abs/2301.08440">Paper</a><a href="https://github.com/bokveizen/non-fragile-hypercore">Code</a><a href="slides/hypercore_dami23.pdf">Slides</a>
+    <a class="bib" href="bib/hypercore_dami23.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@article{Bu2023ktHypercore,
+  title={Hypercore Decomposition for Non-Fragile Hyperedges: Concepts, Algorithms, Observations, and Applications},
+  author={Bu, Fanchen and Lee, Geon and Shin, Kijung},
+  journal={Data Mining and Knowledge Discovery},
+  year={2023},
+  volume={37},
+  pages={2389 - 2437},
+  publisher={Springer}
+}</pre><a download href="bib/hypercore_dami23.txt">Download BibTeX</a></template>
+    <div class="notes">ECML PKDD 2023 Journal Track</div></div></article></div><div class="year" data-year="2022"><h3 id="publications-2022">2022</h3><article id="FGD_aaai22" data-type="C" data-search="AAAI Conference on Artificial Intelligence (AAAI) 2022.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c2" class="number" href="#FGD_aaai22" aria-label="Permanent link to C2">[C2]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2205.08385">Feedback Gradient Descent: Efficient and Stable Optimization with Orthogonality for DNNs</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong> and Dong Eui Chang</div>
+    <div class="resources"><span title="AAAI Conference on Artificial Intelligence (AAAI) 2022.">AAAI 2022</span><a href="https://arxiv.org/abs/2205.08385">Paper</a><a href="https://github.com/bokveizen/Feedback-Gradient-Descent">Code</a>
+    <a class="bib" href="bib/FGD_aaai22.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Bu2022FeedbackGD,
+  title={Feedback Gradient Descent: Efficient and Stable Optimization with Orthogonality for DNNs},
+  author={Bu, Fanchen and Chang, Dong Eui},
+  booktitle={AAAI},
+  year={2022}
+}</pre><a download href="bib/FGD_aaai22.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article></div><div class="year" data-year="2020"><h3 id="publications-2020">2020</h3><article id="DPSR_icceasia20" data-type="C" data-search="IEEE International Conference on Consumer Electronics -- Asia (ICCE-Asia) 2020.  Conference" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <a id="publication-c1" class="number" href="#DPSR_icceasia20" aria-label="Permanent link to C1">[C1]</a>
+    <div><h4 itemprop="headline"><a itemprop="url" href="https://arxiv.org/abs/2007.03961">Double Prioritized State Recycled Experience Replay</a></h4>
+    <div class="authors"><strong>Fanchen Bu</strong> and Dong Eui Chang</div>
+    <div class="resources"><span title="IEEE International Conference on Consumer Electronics -- Asia (ICCE-Asia) 2020.">ICCE-Asia 2020</span><a href="https://arxiv.org/abs/2007.03961">Paper</a><a href="https://github.com/bokveizen/DPSR">Code</a>
+    <a class="bib" href="bib/DPSR_icceasia20.txt">BibTeX</a>
+    <button hidden class="copy">Copy BibTeX</button></div>
+    <template><pre>@inproceedings{Bu2020DPSR,
+  title={Double Prioritized State Recycled Experience Replay},
+  author={Bu, Fanchen and Chang, Dong Eui},
+  booktitle={2020 IEEE International Conference on Consumer Electronics-Asia (ICCE-Asia)},
+  year={2020}
+}</pre><a download href="bib/DPSR_icceasia20.txt">Download BibTeX</a></template>
+    <div class="notes"></div></div></article></div></section>
+<section class="timeline" id="education"><h2 id="6d1ef24c-d8d9-4d97-a8e0-d5005e923f0f">Education</h2>
+<h3 id="1c023fc0-869f-49df-a8a3-c71ede717d22">Ph.D. Student</h3>
+<p id="09c7a5da-d106-401c-8081-d29e67bb91aa"><em>2022.03 – 2027.02</em> | <strong>Korea Advanced Institute of Science and Technology (KAIST)</strong></p>
+<ul id="ae1aa2b3-06f4-4156-866d-8c4f73b609cc"> <li><a href="https://sites.google.com/view/kaistdata/home">Data Mining Lab</a> (Supervisor: <a href="https://scholar.google.com/citations?user=Yp3Cz5AAAAAJ">Prof. Shin, Kijung [신기정]</a>)</li> </ul>
+<ul id="120e56e6-91e7-4396-abac-47b0783c028d"> <li>Electrical Engineering</li> </ul>
+<ul> <li>Thesis: On Higher-Order Dependencies in Complex Networks</li> </ul>
+<h3 id="04676e6e-c9af-4adf-bc65-7fbbd5853246">M.S.</h3>
+<p id="f3e6d6bd-4779-461b-986b-23a2ade0f9b2"><em>2019.09 - 2021.08</em> | <strong>Korea Advanced Institute of Science and Technology (KAIST)</strong></p>
+<ul id="6d67194d-1e14-4352-9d25-3d305cbac94e"> <li><a href="https://control.kaist.ac.kr/home">Control Lab</a> (Supervisor: <a href="https://scholar.google.com/citations?user=1SrVSfMAAAAJ">Prof. Chang, Dong Eui [장동의]</a>) </li> </ul>
+<ul id="b70337f9-f020-4da8-b1e3-5784b73173d0"> <li>Electrical Engineering, GPA: 4.21/4.3</li> </ul>
+<ul id="1f995fb0-b3cf-4e26-9933-6db0089c914f"> <li>Thesis: A Novel Optimization Algorithm with Orthogonality for Deep Neural Networks Inspired by Feedback Integrators</li> </ul>
+<h3 id="521f304b-d5ac-4a95-9ea0-6ab1a65cc484">B.Eng.</h3>
+<p id="6af1b3b6-ef43-4c55-8ba6-711e761d1e41"><em>2015.09 - 2019.08</em> | <strong>University of Chinese Academy of Sciences (UCAS)</strong></p>
+<ul id="46c6c777-a6c4-49be-8dc8-b6aae8799a6c"> <li>Computer Science and Technology, GPA: 3.71/4</li> </ul>
+<ul id="b47d71fb-c3b7-44a8-b31a-15254462af88"> <li>Thesis: Vehicle Trajectory Prediction Based on Deep Learning (Supervisor: <a href="https://scholar.google.com/citations?user=RxvYlNQAAAAJ">Prof. Zhao, Dongbin [趙冬斌]</a>) </li> </ul>
+</section>
+<section class="timeline" id="research-experience"><h2>Research Experience</h2>
+<h3>Visiting Researcher</h3>
+<p><em>2026.09 - 2026.11</em> | <strong>KTH Royal Institute of Technology</strong></p>
+<ul> <li>Host: <a href="https://scholar.google.com/citations?hl=en&amp;user=11JgipcAAAAJ">Prof. Aristides Gionis</a></li> </ul>
+<h3>Visiting Researcher</h3>
+<p><em>2025.03 - 2025.06</em> | <strong>CENTAI Institute (now Intesa Sanpaolo AI Research)</strong></p>
+<ul> <li>Host: <a href="https://scholar.google.com/citations?user=R1Jt75cAAAAJ">Dr. Bonchi, Francesco</a></li> </ul>
+<ul> <li>Collaborator: <a href="https://scholar.google.com/citations?user=yMyLQ2cAAAAJ">Dr. Miyauchi, Atsushi [宮内 敦史]</a></li> </ul>
+<h3 id="7be92054-fde0-43f9-973c-06d2efb12828">Research Assistant</h3>
+<p id="584fbf87-2b82-41c4-9d53-d4731933a41f"><em>2021.09 - 2022.02</em> | <strong>Korea Advanced Institute of Science and Technology (KAIST)</strong></p>
+<ul id="3a352535-bf96-4073-89b0-7280a4d362d2"> <li><a href="https://sites.google.com/view/kaistdata/home">Data Mining Lab</a> (Supervisor: <a href="https://scholar.google.com/citations?user=Yp3Cz5AAAAAJ">Prof. Shin, Kijung [신기정]</a>)</li> </ul>
+</section>
+<section id="academic-services"><h2>Academic service</h2><details open><summary>Conferences · 11</summary><div class="role"><strong>[C11] International Conference on Learning Representations (ICLR)</strong><ul><li>Reviewer: 2026 - 2027</li><li>Note: Selected as one of the <a href="https://iclr.cc/Conferences/2026/ProgramCommittee#top-200-reviewers">top reviewers</a> (top 200) in ICLR 2026 </li></ul></div><div class="role"><strong>[C10] AAAI Conference on Artificial Intelligence (AAAI)</strong><ul><li>Reviewer: 2026 - 2027</li></ul></div><div class="role"><strong>[C9] ACM International Conference on Information and Knowledge Management (CIKM)</strong><ul><li>Reviewer: 2025 - 2026</li><li>Session Chair: 2025</li></ul></div><div class="role"><strong>[C8] Conference on Neural Information Processing Systems (NeurIPS)</strong><ul><li>Reviewer: 2025 - 2026</li></ul></div><div class="role"><strong>[C7] International Conference on Machine Learning (ICML)</strong><ul><li>Reviewer: 2025 - 2027</li><li>Note: Selected as a <a href="https://icml.cc/Conferences/2026/ProgramCommittee#gold">Gold reviewer</a> (top 25%) in ICML 2026 </li></ul></div><div class="role"><strong>[C6] Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD)</strong><ul><li>Workshop Organizer: 2025 (<a href="https://pakdd-glfm-2025.github.io/">GLFM</a>)</li></ul></div><div class="role"><strong>[C5] ACM Web Conference (TheWebConf/WWW)</strong><ul><li>Reviewer: 2025 - 2027</li></ul></div><div class="role"><strong>[C4] Learning on Graphs Conference (LoG)</strong><ul><li>Reviewer: 2024, 2026</li><li>Note: Selected as one of the <a href="https://log2024.logconference.org/program-committee/#-top-reviewers">top reviewers</a> (top 32) in LoG 2024 </li></ul></div><div class="role"><strong>[C3] European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD)</strong><ul><li>Reviewer: 2024</li></ul></div><div class="role"><strong>[C2] Asian Conference on Machine Learning (ACML)</strong><ul><li>Reviewer: 2024 - 2026</li></ul></div><div class="role"><strong>[C1] ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)</strong><ul><li>Reviewer: 2024 - 2027</li><li>Note: Selected as one of the <a href="https://kdd2026.kdd.org/kdd-best-reviewers/">best reviewers</a> (top 407) in KDD 2026 (both August and February Cycles) </li><li>Note: Selected as one of the <a href="https://kdd.org/kdd2025/research-track-program-committee/">outstanding reviewers</a> (top 10%) in KDD 2025 (both August and February Cycles) </li></ul></div></details><details open><summary>Journals · 16</summary><div class="role"><strong>[J16] Progress in Artificial Intelligence</strong><ul><li>Reviewer: 2026</li></ul></div><div class="role"><strong>[J15] Transactions on Machine Learning Research (TMLR)</strong><ul><li>Reviewer: 2026</li></ul></div><div class="role"><strong>[J14] Data Mining and Knowledge Discovery (DAMI)</strong><ul><li>Reviewer: 2026</li></ul></div><div class="role"><strong>[J13] Machine Learning</strong><ul><li>Reviewer: 2026</li></ul></div><div class="role"><strong>[J12] IEEE Transactions on Knowledge and Data Engineering (TKDE)</strong><ul><li>Reviewer: 2026</li></ul></div><div class="role"><strong>[J11] Journal of Network and Systems Management</strong><ul><li>Reviewer: 2026</li></ul></div><div class="role"><strong>[J10] PLoS One</strong><ul><li>Reviewer: 2026</li></ul></div><div class="role"><strong>[J9] Neural Processing Letters</strong><ul><li>Reviewer: 2025</li></ul></div><div class="role"><strong>[J8] VLDB Journal</strong><ul><li>Reviewer: 2025 - 2026</li></ul></div><div class="role"><strong>[J7] Computational and Mathematical Organization Theory</strong><ul><li>Reviewer: 2025</li></ul></div><div class="role"><strong>[J6] Scientific Reports</strong><ul><li>Reviewer: 2025</li></ul></div><div class="role"><strong>[J5] IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</strong><ul><li>Reviewer: 2025 - 2026</li></ul></div><div class="role"><strong>[J4] International Journal of Machine Learning and Cybernetics (IJMLC)</strong><ul><li>Reviewer: 2024</li></ul></div><div class="role"><strong>[J3] IEEE Transactions on Network Science and Engineering (TNSE)</strong><ul><li>Reviewer: 2024, 2026</li></ul></div><div class="role"><strong>[J2] Journal of Supercomputing</strong><ul><li>Reviewer: 2024 - 2025</li></ul></div><div class="role"><strong>[J1] Big Data Research</strong><ul><li>Reviewer: 2024</li></ul></div></details></section>
+<section><h2><a href="beyond.html">Beyond research ↗</a></h2>Besides research, I like music, math, thinking, and exercise.</section>
+<dialog aria-labelledby="citation"><form method="dialog"><button>Close</button></form><h2 id="citation">BibTeX</h2><div></div><button class="copy">Copy BibTeX</button></dialog>
+</main>
+<footer>Fanchen Bu · <a href="mailto:boqvezen97@kaist.ac.kr">boqvezen97@kaist.ac.kr</a><a href="#main">Top ↑</a></footer></body></html>
