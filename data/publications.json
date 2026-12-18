@@ -1,0 +1,534 @@
+[
+  {
+    "key": "AEROBAT_iclr27",
+    "id": "C23",
+    "title": "Causal Behavioral Evaluation of AI Agents at Scale via Automated Behavioral Science",
+    "authors": "Soo Yong Lee*, Jongha Lee*, Jaewan Chun, Hyunjin Hwang, Fanchen Bu, Dongyeong Hwang, Ziv Ben-Zion, Taekwan Kim, Denny Borsboom, Jaemin Yoo, and Kijung Shin",
+    "year": 2027,
+    "venue": "ICLR {year}",
+    "full": "International Conference on Learning Representations (ICLR) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.10030",
+      "code": "https://github.com/syleeheal/AEROBAT",
+      "bib": "bib/AEROBAT_iclr27.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "distance_decaying_core_kdd27",
+    "id": "C22",
+    "title": "Distance-Decaying Core Decomposition",
+    "authors": "Fanchen Bu, Atsushi Miyauchi, Yeongho Kim, Jaewan Chun, Kijung Shin, and Francesco Bonchi",
+    "year": 2027,
+    "venue": "KDD {year}",
+    "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.23693",
+      "code": "https://github.com/bokveizen/distance-decaying-core",
+      "bib": "bib/distance_decaying_core_kdd27.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "AI_agent_societies_kdd26",
+    "id": "C21",
+    "title": "Toward a Science of AI Agent Societies",
+    "authors": "Geon Lee*, Fanchen Bu*, Soo Yong Lee*, Sunwoo Kim, and Kijung Shin",
+    "year": 2026,
+    "venue": "KDD {year} (Blue Sky Ideas Track)",
+    "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) {year}. (Blue Sky Ideas Track)",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.25404",
+      "bib": "bib/AI_agent_societies_kdd26.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "epgm_kais26",
+    "id": "J7",
+    "title": "Edge Probability Graph Models Beyond Edge Independency: Concepts, Analyses, and Algorithms",
+    "authors": "Fanchen Bu, Ruochen Yang, Paul Bogdan, and Kijung Shin",
+    "year": 2026,
+    "venue": "Knowledge and Information Systems (KAIS) {year}",
+    "full": "Knowledge and Information Systems (KAIS) {year}.",
+    "links": {
+      "paper": "papers/epgm_kais26.pdf",
+      "code": "https://github.com/bokveizen/edge-probability-graph-model",
+      "bib": "bib/epgm_kais26.txt",
+      "doi": "https://doi.org/10.1007/s10115-026-02939-3"
+    },
+    "notes": [
+      "Journal Extension of <a href=\"#publication-c20\">[C20]</a>",
+      "Invited as one of the best-ranked papers of ICDM 2025"
+    ]
+  },
+  {
+    "key": "HG_cent_csur26",
+    "id": "J6",
+    "title": "A Survey on Centrality and Importance Measures in Hypergraphs: Categorization and Empirical Insights",
+    "authors": "Jaewan Chun*, Fanchen Bu*, Yeongho Kim, Atsushi Miyauchi, Francesco Bonchi, and Kijung Shin",
+    "year": 2026,
+    "venue": "ACM Computing Surveys (CSUR) {year}",
+    "full": "ACM Computing Surveys (CSUR) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2512.00107",
+      "code": "https://github.com/jaewan01/hypergraph-centrality-survey",
+      "bib": "bib/HG_cent_csur26.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "LightGCNpp_tors26",
+    "id": "J5",
+    "title": "Revisiting LightGCN: Unexpected Inflexibility, Inconsistency, and A Remedy Towards Improved Recommendation",
+    "authors": "Geon Lee, Kyungho Kim, Fanchen Bu, Langzhang Liang, and Kijung Shin",
+    "year": 2026,
+    "venue": "ACM Transactions on Recommender Systems (TORS) {year}",
+    "full": "ACM Transactions on Recommender Systems (TORS) {year}.",
+    "links": {
+      "paper": "papers/LightGCNpp_tors26.pdf",
+      "code": "https://github.com/geon0325/LightGCNpp",
+      "bib": "bib/LightGCNpp_tors26.txt",
+      "doi": "https://doi.org/10.1145/3760763"
+    },
+    "notes": []
+  },
+  {
+    "key": "Problem2Graph_arxiv26",
+    "id": "P2",
+    "title": "Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations",
+    "authors": "Fanchen Bu, Soo Yong Lee, and Kijung Shin",
+    "year": 2026,
+    "venue": "arXiv:2612.26508",
+    "full": "arXiv:2612.26508.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26508",
+      "code": "https://github.com/Problem2Graph/problem2graph",
+      "website": "https://problem2graph.github.io/",
+      "dataset": "https://github.com/Problem2Graph/problem2graph/releases/tag/v1.0.2",
+      "bib": "bib/Problem2Graph_arxiv26.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "Higher_Order_Reasons_arxiv26",
+    "id": "P1",
+    "title": "Do Higher-Order Models Win for Higher-Order Reasons? Rethinking Performance Gains in Hypergraph Learning",
+    "authors": "Fanchen Bu, Fan Li, Geon Lee, Sunwoo Kim, Xiaoyang Wang, Renaud Lambiotte, and Kijung Shin",
+    "year": 2026,
+    "venue": "arXiv:2610.07981",
+    "full": "arXiv:2610.07981.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.07981",
+      "code": "https://anonymous.4open.science/r/HO-perf-attribution/",
+      "bib": "bib/Higher_Order_Reasons_arxiv26.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "epgm_icdm25",
+    "id": "C20",
+    "title": "Edge Probability Graph Models Beyond Edge Independency: Concepts, Analyses, and Algorithms",
+    "authors": "Fanchen Bu, Ruochen Yang, Paul Bogdan, and Kijung Shin",
+    "year": 2025,
+    "venue": "ICDM {year}",
+    "full": "IEEE International Conference on Data Mining (ICDM) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2405.16726",
+      "code": "https://github.com/bokveizen/edge-probability-graph-model",
+      "slides": "slides/EPGM_icdm25.pdf",
+      "video": "https://www.youtube.com/watch?v=thzdlthFFZk",
+      "bib": "bib/epgm_icdm25.txt"
+    },
+    "notes": [
+      "Journal Extension in KAIS 2026 <a href=\"#publication-j7\">[J7]</a>"
+    ]
+  },
+  {
+    "key": "anchor_icdm25",
+    "id": "C19",
+    "title": "Identifying Group Anchors in Real-World Group Interactions Under Label Scarcity",
+    "authors": "Fanchen Bu, Geon Lee, Minyoung Choe, and Kijung Shin",
+    "year": 2025,
+    "venue": "ICDM {year}",
+    "full": "IEEE International Conference on Data Mining (ICDM) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2509.20762",
+      "code": "https://github.com/bokveizen/anchor_radar",
+      "slides": "slides/anchor_icdm25.pdf",
+      "video": "https://www.youtube.com/watch?v=wzcjLBKfMzQ",
+      "bib": "bib/anchor_icdm25.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "HyperSearch_icdm25",
+    "id": "C18",
+    "title": "HyperSearch: Prediction of New Hyperedges through Unconstrained yet Efficient Search",
+    "authors": "Hyunjin Choo, Fanchen Bu, Hyunjin Hwang, Young-Gyu Yoon, and Kijung Shin",
+    "year": 2025,
+    "venue": "ICDM {year}",
+    "full": "IEEE International Conference on Data Mining (ICDM) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2510.17153",
+      "code": "https://github.com/jin-choo/HyperSearch",
+      "slides": "slides/hypersearch_icdm25.pdf",
+      "video": "https://www.youtube.com/watch?v=GaJ6FiYRQus",
+      "bib": "bib/HyperSearch_icdm25.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "NIKgeo_kcc25",
+    "id": "C17",
+    "title": "PyTorch-based Geometric Learning with Non-CUDA Processing Units: Experiences from Intel Gaudi-v2 HPUs",
+    "authors": "Fanchen Bu and Kijung Shin",
+    "year": 2025,
+    "venue": "KCC {year}",
+    "full": "Korea Computer Congress (KCC) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2507.01031",
+      "code": "https://github.com/bokveizen/gaudi-geometric-learning/",
+      "bib": "bib/NIKgeo_kcc25.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "rl4co_kdd25",
+    "id": "C16",
+    "title": "RL4CO: an Extensive Reinforcement Learning for Combinatorial Optimization Benchmark",
+    "authors": "Federico Berto*, Chuanbo Hua*, Junyoung Park*, Laurin Luttmann*, Yining Ma, Fanchen Bu, Jiarui Wang, Haoran Ye, Minsu Kim, Sanghyeok Choi, Zepeda Gast, Andre Hottung, Jianan Zhou, Jieyi Bi, Yu Hu, Fei Liu, Hyeonah Kim, Jiwoo Son, Haeyeon Kim, Davide Angioni, Wouter Kool, Zhiguang Cao, Jie Zhang, Kijung Shin, Cathy Wu, Sungsoo Ahn, Guojie Song, Changhyun Kwon, Lin Xie, and Jinkyoo Park",
+    "year": 2025,
+    "venue": "KDD {year} (Oral)",
+    "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) {year}. (Oral)",
+    "links": {
+      "paper": "https://arxiv.org/abs/2306.17100",
+      "code": "https://github.com/ai4co/rl4co",
+      "bib": "bib/rl4co_kdd25.txt"
+    },
+    "notes": [
+      "Datasets and Benchmarks Track"
+    ],
+    "cv_limit": 8
+  },
+  {
+    "key": "GOKU_icml25",
+    "id": "C15",
+    "title": "Mitigating Over-Squashing in Graph Neural Networks by Spectrum-Preserving Sparsification",
+    "authors": "Langzhang Liang, Fanchen Bu, Zixing Song, Zenglin Xu, Shirui Pan, and Kijung Shin",
+    "year": 2025,
+    "venue": "ICML {year}",
+    "full": "International Conference on Machine Learning (ICML) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2506.16110",
+      "code": "https://github.com/Jinx-byebye/GOKU",
+      "bib": "bib/GOKU_icml25.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "tiger_pakdd25",
+    "id": "C14",
+    "title": "TiGer: Self-Supervised Purification for Time-evolving Graphs",
+    "authors": "Hyeonsoo Jo, Jongha Lee, Fanchen Bu, and Kijung Shin",
+    "year": 2025,
+    "venue": "PAKDD {year}",
+    "full": "Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2503.06990",
+      "code": "https://github.com/HyeonsooJo/TiGer",
+      "bib": "bib/tiger_pakdd25.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "DiffIM_aaai25",
+    "id": "C13",
+    "title": "DiffIM: Differentiable Influence Minimization with Surrogate Modeling and Continuous Relaxation",
+    "authors": "Junghun Lee, Hyunju Kim, Fanchen Bu, Jihoon Ko, Kijung Shin",
+    "year": 2025,
+    "venue": "AAAI {year}",
+    "full": "AAAI Conference on Artificial Intelligence (AAAI) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2502.01031",
+      "code": "https://github.com/junghunl/DiffIM",
+      "bib": "bib/DiffIM_aaai25.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "hidenseek_kdd25",
+    "id": "C12",
+    "title": "On Measuring Unnoticeability of Graph Adversarial Attacks: Observations, New Measure, and Applications",
+    "authors": "Hyeonsoo Jo*, Hyunjin Hwang*, Fanchen Bu, Soo Yong Lee, Chanyoung Park, and Kijung Shin",
+    "year": 2025,
+    "venue": "KDD {year}",
+    "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2501.05015",
+      "code": "https://github.com/HyeonsooJo/Resources-for-HideNSeek",
+      "bib": "bib/hidenseek_kdd25.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "HGsurvey_csur25",
+    "id": "J4",
+    "title": "A Survey on Hypergraph Mining: Patterns, Tools, and Generators",
+    "authors": "Geon Lee*, Fanchen Bu*, Tina Eliassi-Rad, and Kijung Shin",
+    "year": 2025,
+    "venue": "ACM Computing Surveys (CSUR) {year}",
+    "full": "ACM Computing Surveys (CSUR) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2401.08878",
+      "bib": "bib/HGsurvey_csur25.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "SpltCnt_vldb25",
+    "id": "J3",
+    "title": "Estimating Simplet Counts via Sampling",
+    "authors": "Hyunju Kim*, Heechan Moon*, Fanchen Bu, Jihoon Ko, and Kijung Shin",
+    "year": 2025,
+    "venue": "The VLDB Journal {year}",
+    "full": "The VLDB Journal {year}.",
+    "links": {
+      "paper": "papers/SpltCnt_vldb25.pdf",
+      "code": "https://github.com/hhyy0401/simplet_counting",
+      "bib": "bib/SpltCnt_vldb25.txt",
+      "doi": "https://doi.org/10.1007/s00778-024-00890-9"
+    },
+    "notes": [
+      "Journal Extension of <a href=\"#b0510b4c-569a-4fd9-895c-ca1136611b7c\">[C3]</a>"
+    ]
+  },
+  {
+    "key": "UCO_align_icml25_put",
+    "id": "W1",
+    "title": "On Training-Test (Mis)alignment in Unsupervised Combinatorial Optimization: Observation, Empirical Exploration, and Analysis",
+    "authors": "Fanchen Bu and Kijung Shin",
+    "year": 2025,
+    "venue": "ICML {year}",
+    "full": "Workshop on Test-Time Adaptation @ International Conference on Machine Learning (ICML) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2506.16732",
+      "code": "https://github.com/bokveizen/uco_derand",
+      "bib": "bib/UCO_align_icml25_put.txt"
+    },
+    "notes": [
+      "Workshop on Test-Time Adaptation"
+    ]
+  },
+  {
+    "key": "muse_neurips24",
+    "id": "C11",
+    "title": "Rethinking Reconstruction-based Graph-Level Anomaly Detection: Limitations and a Simple Remedy",
+    "authors": "Sunwoo Kim, Soo Yong Lee, Fanchen Bu, Shinhwan Kang, Kyungho Kim, Jaemin Yoo, and Kijung Shin",
+    "year": 2024,
+    "venue": "NeurIPS {year}",
+    "full": "Conference on Neural Information Processing Systems (NeurIPS) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2410.20366",
+      "code": "https://github.com/kswoo97/GLAD_MUSE",
+      "bib": "bib/muse_neurips24.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "ucom2_icml24",
+    "id": "C10",
+    "title": "Tackling Prevalent Conditions in Unsupervised Combinatorial Optimization: Cardinality, Minimum, Covering, and More",
+    "authors": "Fanchen Bu, Hyeonsoo Jo, Soo Yong Lee, Sungsoo Ahn, and Kijung Shin",
+    "year": 2024,
+    "venue": "ICML {year}",
+    "full": "International Conference on Machine Learning (ICML) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2405.08424",
+      "code": "https://github.com/ai4co/unsupervised-CO-ucom2",
+      "bib": "bib/ucom2_icml24.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "AXhomoph_icml24",
+    "id": "C9",
+    "title": "Feature Distribution on Graph Topology Mediates the Effect of Graph Convolution: Homophily Perspective",
+    "authors": "Soo Yong Lee, Sunwoo Kim, Fanchen Bu, Jaemin Yoo, Jiliang Tang, and Kijung Shin",
+    "year": 2024,
+    "venue": "ICML {year}",
+    "full": "International Conference on Machine Learning (ICML) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2402.04621",
+      "code": "https://github.com/syleeheal/AX-Dependence-Mediate-Graph-Conv",
+      "bib": "bib/AXhomoph_icml24.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "hypeboy_iclr24",
+    "id": "C8",
+    "title": "HypeBoy: Generative Self-Supervised Representation Learning on Hypergraphs",
+    "authors": "Sunwoo Kim, Shinhwan Kang, Fanchen Bu, Soo Yong Lee, Jaemin Yoo, and Kijung Shin",
+    "year": 2024,
+    "venue": "ICLR {year}",
+    "full": "International Conference on Learning Representations (ICLR) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2404.00638",
+      "code": "https://github.com/kswoo97/hypeboy",
+      "bib": "bib/hypeboy_iclr24.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "metaGC_cikm23",
+    "id": "C7",
+    "title": "Robust Graph Clustering via Meta Weighting for Noisy Graphs",
+    "authors": "Hyeonsoo Jo, Fanchen Bu, and Kijung Shin",
+    "year": 2023,
+    "venue": "CIKM {year}",
+    "full": "ACM International Conference on Information and Knowledge Management (CIKM) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2311.00322",
+      "code": "https://github.com/HyeonsooJo/MetaGC",
+      "slides": "slides/metaGC_cikm23.pdf",
+      "video": "videos/metaGC_cikm23.mp4",
+      "bib": "bib/metaGC_cikm23.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "merge_kdd23",
+    "id": "C6",
+    "title": "On Improving the Cohesiveness of Graphs by Merging Nodes: Formulation, Analysis, and Algorithms",
+    "authors": "Fanchen Bu and Kijung Shin",
+    "year": 2023,
+    "venue": "KDD {year}",
+    "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2306.06368",
+      "code": "https://github.com/bokveizen/cohesive-truss-merge",
+      "slides": "slides/truss_kdd23.pdf",
+      "video": "https://youtu.be/eqouia5ruvk",
+      "bib": "bib/merge_kdd23.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "transitivity_kdd23",
+    "id": "C5",
+    "title": "How Transitive Are Real-World Group Interactions? - Measurement and Reproduction",
+    "authors": "Sunwoo Kim, Fanchen Bu, Minyoung Choe, Jaemin Yoo, and Kijung Shin",
+    "year": 2023,
+    "venue": "KDD {year}",
+    "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2306.02358",
+      "code": "https://github.com/kswoo97/hypertrans",
+      "slides": "slides/transitivity_kdd23.pdf",
+      "video": "https://youtu.be/u5exUDYi-UE",
+      "bib": "bib/transitivity_kdd23.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "AEROGNN_icml23",
+    "id": "C4",
+    "title": "Towards Deep Attention in Graph Neural Networks: Problems and Remedies",
+    "authors": "Soo Yong Lee, Fanchen Bu, Jaemin Yoo, and Kijung Shin",
+    "year": 2023,
+    "venue": "ICML {year}",
+    "full": "International Conference on Machine Learning (ICML) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2306.02376",
+      "code": "https://github.com/syleeheal/AERO-GNN",
+      "slides": "slides/aero_icml23.pdf",
+      "video": "https://youtu.be/LbTuet6K-so",
+      "bib": "bib/AEROGNN_icml23.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "SC3_www23",
+    "id": "C3",
+    "title": "Characterization of Simplicial Complexes by Counting Simplets Beyond Four Nodes",
+    "authors": "Hyunju Kim, Jihoon Ko, Fanchen Bu, and Kijung Shin",
+    "year": 2023,
+    "venue": "TheWebConf (WWW) {year}",
+    "full": "ACM Web Conference (WWW) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2302.05505",
+      "code": "https://github.com/hhyy0401/SC3",
+      "slides": "slides/simplet_www23.pdf",
+      "video": "https://youtu.be/xIP9lz-UtEI",
+      "bib": "bib/SC3_www23.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "PEAR_dami23",
+    "id": "J2",
+    "title": "Interplay between Topology and Edge Weights in Real-World Graphs: Concepts, Patterns, and an Algorithm",
+    "authors": "Fanchen Bu, Shinhwan Kang, and Kijung Shin",
+    "year": 2023,
+    "venue": "Data Mining and Knowledge Discovery (DAMI) {year}",
+    "full": "Data Mining and Knowledge Discovery (DAMI) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2305.09083",
+      "code": "https://github.com/bokveizen/topology-edge-weight-interplay",
+      "slides": "slides/pear_dami23.pdf",
+      "bib": "bib/PEAR_dami23.txt"
+    },
+    "notes": [
+      "ECML PKDD 2023 Journal Track"
+    ]
+  },
+  {
+    "key": "hypercore_dami23",
+    "id": "J1",
+    "title": "Hypercore Decomposition for Non-Fragile Hyperedges: Concepts, Algorithms, Observations, and Applications",
+    "authors": "Fanchen Bu, Geon Lee, and Kijung Shin",
+    "year": 2023,
+    "venue": "Data Mining and Knowledge Discovery (DAMI) {year}",
+    "full": "Data Mining and Knowledge Discovery (DAMI) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2301.08440",
+      "code": "https://github.com/bokveizen/non-fragile-hypercore",
+      "slides": "slides/hypercore_dami23.pdf",
+      "bib": "bib/hypercore_dami23.txt"
+    },
+    "notes": [
+      "ECML PKDD 2023 Journal Track"
+    ]
+  },
+  {
+    "key": "FGD_aaai22",
+    "id": "C2",
+    "title": "Feedback Gradient Descent: Efficient and Stable Optimization with Orthogonality for DNNs",
+    "authors": "Fanchen Bu and Dong Eui Chang",
+    "year": 2022,
+    "venue": "AAAI {year}",
+    "full": "AAAI Conference on Artificial Intelligence (AAAI) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2205.08385",
+      "code": "https://github.com/bokveizen/Feedback-Gradient-Descent",
+      "bib": "bib/FGD_aaai22.txt"
+    },
+    "notes": []
+  },
+  {
+    "key": "DPSR_icceasia20",
+    "id": "C1",
+    "title": "Double Prioritized State Recycled Experience Replay",
+    "authors": "Fanchen Bu and Dong Eui Chang",
+    "year": 2020,
+    "venue": "ICCE-Asia {year}",
+    "full": "IEEE International Conference on Consumer Electronics -- Asia (ICCE-Asia) {year}.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2007.03961",
+      "code": "https://github.com/bokveizen/DPSR",
+      "bib": "bib/DPSR_icceasia20.txt"
+    },
+    "notes": []
+  }
+]
