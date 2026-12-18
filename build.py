@@ -95,7 +95,6 @@ home = (
 personal = f"""<h1>Beyond research</h1>
 <p>I like music, math, thinking, and exercise. Here are some personal favorites.</p>
 <div class="jump"><a href="#favorite-music">Music</a> · <a href="#languages">Languages</a> · <a href="#20203e87-3239-4221-935a-e1c1265bac39">Tools</a> · <a href="#3d7c9991-37d1-4009-9640-c3d6c2780de2">Miscellanea</a></div>
-<blockquote><span lang="zh">過則勿憚改。</span> When you make a mistake, don't be afraid to correct yourself. <cite>《論語·學而》</cite></blockquote>
 <div class="personal"><section id="favorite-music">{fragment("favorite-music")}</section>
 <section id="languages">{fragment("languages")}</section>{fragment("more")}</div>"""
 

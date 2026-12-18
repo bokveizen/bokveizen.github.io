@@ -675,3 +675,18 @@ dialog .copy {
     column-gap: 11px;
   }
 }
+#about blockquote {
+  margin-top: 21px;
+  padding: 0 0 0 14px;
+  background: none;
+  color: var(--muted);
+  font-size: 14px;
+}
+#about blockquote span {
+  font-size: 19px;
+  color: var(--ink);
+}
+#about cite {
+  white-space: nowrap;
+  font-style: normal;
+}
