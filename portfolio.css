@@ -586,16 +586,92 @@ footer {
   }
 }
 @media (max-width: 495px) {
-  .contact { display:grid; grid-template-columns: 1fr 1fr auto; text-align:center; gap:4px 12px; font-size:14px }
-  .contact .primary {grid-row:span 2; padding:12px 5px}
-  .contact a {padding:4px 0}
-  .contact a:nth-child(2),.contact a:nth-child(4){text-align:left}
+  .contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    text-align: center;
+    gap: 4px 12px;
+    font-size: 14px;
+  }
+  .contact .primary {
+    grid-row: span 2;
+    padding: 12px 5px;
+  }
+  .contact a {
+    padding: 4px 0;
+  }
+  .contact a:nth-child(2),
+  .contact a:nth-child(4) {
+    text-align: left;
+  }
 }
-@media (min-width:701px) {
- .timeline {display:grid;grid-template-columns:25% auto}
- .timeline h2{grid-column:span 2}
- .timeline h3{grid-column:1;margin:0;padding:16px 0 0}
- .timeline p{grid-column:2;padding-top:16px;margin:0}
- .timeline h3:not(:first-of-type),.timeline h3:not(:first-of-type)+p{margin-top:18px;border-top:1px solid var(--line)}
- .timeline ul{grid-column:2}
+@media (min-width: 701px) {
+  .timeline {
+    display: grid;
+    grid-template-columns: 25% auto;
+  }
+  .timeline h2 {
+    grid-column: span 2;
+  }
+  .timeline h3 {
+    grid-column: 1;
+    margin: 0;
+    padding: 16px 0 0;
+  }
+  .timeline p {
+    grid-column: 2;
+    padding-top: 16px;
+    margin: 0;
+  }
+  .timeline h3:not(:first-of-type),
+  .timeline h3:not(:first-of-type) + p {
+    margin-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  .timeline ul {
+    grid-column: 2;
+  }
+}
+.meta a,
+blockquote a,
+p a,
+li a,
+.notes a,
+.jump a,
+footer a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+p a:hover,
+li a:hover,
+.notes a:hover {
+  text-decoration-thickness: 2px;
+}
+.copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.resources .copy {
+  font-size: 0;
+  min-width: 30px;
+  min-height: 32px;
+  justify-content: center;
+}
+.resources .copy svg {
+  width: 16px;
+  height: 16px;
+}
+.resources .copy:hover {
+  color: var(--blue);
+  background: var(--soft);
+}
+dialog .copy {
+  margin-top: 8px;
+}
+@media (max-width: 700px) {
+  .resources {
+    column-gap: 11px;
+  }
 }

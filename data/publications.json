@@ -60,7 +60,8 @@
     "notes": [
       "Journal Extension of <a href=\"#publication-c20\">[C20]</a>",
       "Invited as one of the best-ranked papers of ICDM 2025"
-    ]
+    ],
+    "alias": "publication-j7"
   },
   {
     "key": "HG_cent_csur26",
@@ -142,7 +143,8 @@
     },
     "notes": [
       "Journal Extension in KAIS 2026 <a href=\"#publication-j7\">[J7]</a>"
-    ]
+    ],
+    "alias": "publication-c20"
   },
   {
     "key": "anchor_icdm25",
@@ -283,7 +285,8 @@
       "paper": "https://arxiv.org/abs/2401.08878",
       "bib": "bib/HGsurvey_csur25.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "a63d77ff-67a0-4eeb-853b-7bf91d76dfda"
   },
   {
     "key": "SpltCnt_vldb25",
@@ -348,7 +351,8 @@
       "code": "https://github.com/ai4co/unsupervised-CO-ucom2",
       "bib": "bib/ucom2_icml24.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "b9cd8371-62c5-4c27-bc4d-ec668a37cb07"
   },
   {
     "key": "AXhomoph_icml24",
@@ -363,7 +367,8 @@
       "code": "https://github.com/syleeheal/AX-Dependence-Mediate-Graph-Conv",
       "bib": "bib/AXhomoph_icml24.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "dbd205c2-f828-4dea-ad9b-254cd228919f"
   },
   {
     "key": "hypeboy_iclr24",
@@ -378,7 +383,8 @@
       "code": "https://github.com/kswoo97/hypeboy",
       "bib": "bib/hypeboy_iclr24.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "f7cc1f1e-fb43-4078-ba65-97eff290f8ae"
   },
   {
     "key": "metaGC_cikm23",
@@ -395,7 +401,8 @@
       "video": "videos/metaGC_cikm23.mp4",
       "bib": "bib/metaGC_cikm23.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "6bad08a9-8f2a-41cb-ad54-b5cc4da1c61c"
   },
   {
     "key": "merge_kdd23",
@@ -412,7 +419,8 @@
       "video": "https://youtu.be/eqouia5ruvk",
       "bib": "bib/merge_kdd23.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "80c2e003-a8da-48ad-8c88-920960c177d8"
   },
   {
     "key": "transitivity_kdd23",
@@ -429,7 +437,8 @@
       "video": "https://youtu.be/u5exUDYi-UE",
       "bib": "bib/transitivity_kdd23.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "783068a7-43e6-44fd-b9a4-fcdb8336ce9e"
   },
   {
     "key": "AEROGNN_icml23",
@@ -446,7 +455,8 @@
       "video": "https://youtu.be/LbTuet6K-so",
       "bib": "bib/AEROGNN_icml23.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "0b2edf88-5239-41bc-a1e4-cb33bba194ee"
   },
   {
     "key": "SC3_www23",
@@ -463,7 +473,8 @@
       "video": "https://youtu.be/xIP9lz-UtEI",
       "bib": "bib/SC3_www23.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "b0510b4c-569a-4fd9-895c-ca1136611b7c"
   },
   {
     "key": "PEAR_dami23",
@@ -481,7 +492,8 @@
     },
     "notes": [
       "ECML PKDD 2023 Journal Track"
-    ]
+    ],
+    "alias": "e964dbc3-33de-41f3-9c8d-40c333ce1bef"
   },
   {
     "key": "hypercore_dami23",
@@ -499,7 +511,8 @@
     },
     "notes": [
       "ECML PKDD 2023 Journal Track"
-    ]
+    ],
+    "alias": "6c18c610-1a33-4366-9c62-3681aeee2dc7"
   },
   {
     "key": "FGD_aaai22",
@@ -514,7 +527,8 @@
       "code": "https://github.com/bokveizen/Feedback-Gradient-Descent",
       "bib": "bib/FGD_aaai22.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "d5110ff0-90a5-431f-b0e3-08d7fd82aa5e"
   },
   {
     "key": "DPSR_icceasia20",
@@ -529,6 +543,7 @@
       "code": "https://github.com/bokveizen/DPSR",
       "bib": "bib/DPSR_icceasia20.txt"
     },
-    "notes": []
+    "notes": [],
+    "alias": "634b5f37-7ed0-4298-8dd3-731a896949d2"
   }
 ]

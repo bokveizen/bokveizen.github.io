@@ -112,12 +112,15 @@ if ($("#publications")) {
   const dialog = $("dialog");
   function copy(button, source) {
     button.hidden = false;
+    const original = button.innerHTML;
+    button.title = "Copy BibTeX";
+    button.setAttribute("aria-live", "polite");
     button.onclick = async () => {
       const text = source.querySelector("pre").textContent;
       try {
         await navigator.clipboard.writeText(text);
-        button.textContent = "Copied!";
-        setTimeout(() => (button.textContent = "Copy BibTeX"), 1800);
+        button.innerHTML = '<span style="font-size:14px">Copied!</span>';
+        setTimeout(() => (button.innerHTML = original), 1800);
       } catch {
         prompt("Copy this citation", text);
       }
