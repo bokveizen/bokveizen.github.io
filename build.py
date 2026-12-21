@@ -83,7 +83,7 @@ home = (
 <select aria-label="Publication type"><option value="">All types</option>{filters}</select>
 <select aria-label="Year"><option value="">All years</option>{dates}</select>
 <button id="clear">Clear</button></div>
-<div class="meta"><output>{len(works)} works</output> · * Equal contribution · <a href="https://www.semanticscholar.org/author/Fanchen-Bu/2065674134">Semantic Scholar ↗</a></div>
+<div class="meta"><output>{len(works)} works</output> · * Equal contribution · <a href="https://scholar.google.com/citations?user=XjNu7-AAAAAJ">Google Scholar ↗</a> · <a href="https://www.semanticscholar.org/author/Fanchen-Bu/2065674134">Semantic Scholar ↗</a></div>
 {papers}</section>
 <section class="timeline" id="education">{fragment("education")}</section>
 <section class="timeline" id="research-experience">{fragment("research-experience")}</section>
