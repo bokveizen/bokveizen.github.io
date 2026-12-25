@@ -1,6 +1,6 @@
 # Redesign review
 
-The baseline is master at 4f3be91. All work is local on redesign-v2. The public site has not changed.
+This historical review compares the pre-release `redesign-v2` work with `master` at `4f3be91`. Counts and verification results describe that snapshot. See the [README](README.md) for current maintenance and release instructions.
 
 ## Content
 

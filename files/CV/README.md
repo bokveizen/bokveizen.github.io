@@ -2,16 +2,17 @@
 
 ## Fanchen Bu CV Workspace
 
-This folder is self-contained for the CV source and template files. Edit
-`resume.tex`, then run:
+Edit `resume.tex` for nonpublication content. For publications, edit
+[`data/publications.json`](../../data/publications.json) at the repository root.
+Run `make cv` from that root to regenerate `publications.tex`, check the site
+and compile `CV_Fanchen_Bu_latest.pdf` with latexmk and XeLaTeX.
+See the [portfolio README](../../README.md) for verification commands.
 
-```sh
-make
-```
+Running `make` in this directory compiles the existing publication list.
+It does not refresh the list from JSON. Avoid `make distclean` in a working
+copy because it removes every PDF in this directory, including the tracked CV.
 
-The generated PDF is `CV_Fanchen_Bu_latest.pdf`. Use `make clean` to remove
-LaTeX build byproducts while keeping the PDF, or `make distclean` to remove the
-PDF as well.
+## Original template documentation
 
 Hit branch [master](https://github.com/billryan/resume/tree/master) if you wanna an English résumé.
 
