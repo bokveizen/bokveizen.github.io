@@ -60,8 +60,7 @@
       "doi": "https://doi.org/10.1007/s10115-026-02939-3"
     },
     "notes": [
-      "Journal Extension of <a href=\"#publication-c20\">[C20]</a>",
-      "Invited as one of the best-ranked papers of ICDM 2025"
+      "Invited journal extension of <a href=\"#publication-c20\">[C20]</a>, one of the best-ranked papers of ICDM 2025."
     ],
     "alias": "publication-j7"
   },
@@ -161,7 +160,7 @@
       "bib": "bib/epgm_icdm25.txt"
     },
     "notes": [
-      "Journal Extension in KAIS 2026 <a href=\"#publication-j7\">[J7]</a>"
+      "Selected as one of the best-ranked papers of ICDM 2025 and invited for a journal extension in KAIS <a href=\"#publication-j7\">[J7]</a>."
     ],
     "alias": "publication-c20"
   },
