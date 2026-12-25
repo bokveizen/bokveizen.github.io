@@ -95,6 +95,23 @@
     "notes": []
   },
   {
+    "key": "Rejection_Equivalence_arxiv26",
+    "id": "P3",
+    "title": "When Do Stronger Representation Axioms Reject More Committees? Complete Characterization of Rejection Equivalence and Evidence from Real Elections",
+    "authors": "Fanchen Bu, Anastasios Karakoulakis, and Aristides Gionis",
+    "year": 2026,
+    "venue": "arXiv:2612.40360",
+    "full": "arXiv:2612.40360.",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40360",
+      "code": "https://github.com/bokveizen/rejection-equivalence",
+      "bib": "bib/Rejection_Equivalence_arxiv26.txt"
+    },
+    "notes": [
+      "Work done during my <a href=\"#research-experience\">research visit to KTH</a>."
+    ]
+  },
+  {
     "key": "Problem2Graph_arxiv26",
     "id": "P2",
     "title": "Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations",

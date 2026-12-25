@@ -1,0 +1,8 @@
+@misc{bu2026rejection,
+  title={When Do Stronger Representation Axioms Reject More Committees? Complete Characterization of Rejection Equivalence and Evidence from Real Elections},
+  author={Bu, Fanchen and Karakoulakis, Anastasios and Gionis, Aristides},
+  year={2026},
+  eprint={2612.40360},
+  archivePrefix={arXiv},
+  primaryClass={cs.GT}
+}
