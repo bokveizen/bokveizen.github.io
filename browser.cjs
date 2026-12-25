@@ -131,6 +131,22 @@ fs.mkdirSync(output, { recursive: true });
     const plain = await browser.newPage({ javaScriptEnabled: false });
     await plain.goto(url);
     assert.equal(await plain.locator("article:visible").count(), total);
+    const news = JSON.parse(fs.readFileSync("data/news.json"));
+    const visibleNews = plain.locator("#news a:visible");
+    const toggle = plain.locator("#news summary");
+    assert.equal(await visibleNews.count(), Math.min(news.length, 5));
+    assert.equal(await toggle.count(), news.length > 5 ? 1 : 0);
+    if (news.length > 5) {
+      assert.equal(await toggle.innerText(), "Show more ↓");
+      await toggle.press("Enter");
+      assert.equal(await toggle.innerText(), "Show less ↑");
+      assert.deepEqual(
+        await visibleNews.evaluateAll((links) => links.map((a) => a.hash)),
+        news.map(([, , key]) => "#" + key),
+      );
+      await toggle.press("Space");
+      assert.equal(await visibleNews.count(), 5);
+    }
     assert.deepEqual(errors, []);
     console.log("Browser checks passed");
   } finally {

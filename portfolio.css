@@ -222,7 +222,7 @@ section {
 }
 .label,
 .number,
-#news span,
+#news a span,
 .year h3,
 .timeline em {
   font: 500 14px/1.5 var(--mono);
@@ -281,6 +281,25 @@ footer,
 #news a:after {
   content: "↗";
   color: var(--blue);
+}
+#news summary {
+  width: fit-content;
+  padding: 10px 0;
+  list-style: none;
+  font: 600 14px/1.5 Manrope, sans-serif;
+  letter-spacing: normal;
+  color: var(--blue);
+}
+#news summary::-webkit-details-marker {
+  display: none;
+}
+#news details:not([open]) summary span:last-child,
+#news details[open] summary span:first-child {
+  display: none;
+}
+#news summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 .filters {
   gap: 10px;
@@ -529,7 +548,7 @@ footer {
     font-size: 14px;
     padding: 8px 0;
   }
-  #news span {
+  #news a span {
     font-size: 13px;
   }
   #news a:after {

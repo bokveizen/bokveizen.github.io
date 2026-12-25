@@ -61,10 +61,19 @@ papers = "".join(
     + "</div>"
     for y in years
 )
-news = "".join(
-    f'<a href="#{key}"><span>{date}</span><div>{esc(text)}</div></a>'
+NEWS_LIMIT = 5
+news_links = [
+    f'<a href="#{esc(key)}"><span>{esc(date)}</span><div>{esc(text)}</div></a>'
     for date, text, key in load("news")
-)
+]
+news = "".join(news_links[:NEWS_LIMIT])
+if len(news_links) > NEWS_LIMIT:
+    news += (
+        '<details><summary><span>Show more ↓</span><span>Show less ↑</span></summary>'
+        + "".join(news_links[NEWS_LIMIT:])
+        + "</details>"
+    )
+
 service = ""
 for prefix, title in [("C", "Conferences"), ("J", "Journals")]:
     rows = [r for r in load("service") if r["name"].startswith("[" + prefix)]

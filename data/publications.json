@@ -27,7 +27,9 @@
       "code": "https://github.com/bokveizen/distance-decaying-core",
       "bib": "bib/distance_decaying_core_kdd27.txt"
     },
-    "notes": []
+    "notes": [
+      "This project started during my <a href=\"#research-experience\">research visit to CENTAI</a>."
+    ]
   },
   {
     "key": "AI_agent_societies_kdd26",
